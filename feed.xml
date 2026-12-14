@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>MX Daily</title>
+  <link>https://daily.mxmv.ru/</link>
+  <description>Личная газета о работе, науке, городе и безопасности ИИ</description>
+  <language>ru</language>
+  <item>
+      <title>Белок, собранный из предложения — выпуск № 001</title>
+      <link>https://daily.mxmv.ru/2026-10-23.html</link>
+      <guid>https://daily.mxmv.ru/2026-10-23.html</guid>
+      <pubDate>Fri, 23 Oct 2026 05:15:00 GMT</pubDate>
+      <description>Модель Pinal на 16 млрд параметров проектирует работающие белки по текстовому описанию функции. Четыре задачи, четыре лабораторных подтверждения — и несколько причин не спешить с выводами.</description>
+    </item>
+</channel></rss>
