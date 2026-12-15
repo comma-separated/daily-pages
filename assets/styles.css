@@ -309,9 +309,8 @@ figcaption {
 }
 
 .pullquote {
-  column-span: all;
-  margin: 30px 0;
-  padding: 24px 10%;
+  margin: 38px 0;
+  padding: 26px 10%;
   border-top: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
   font-family: var(--display);
@@ -403,8 +402,8 @@ figcaption {
 }
 
 .pullquote-small {
-  margin: 24px 0;
-  padding: 20px 0;
+  margin: 34px 0;
+  padding: 22px 0;
   font-size: 24px;
   text-align: left;
 }
@@ -866,6 +865,7 @@ figcaption {
   }
 
   .pullquote {
+    margin: 30px 0;
     padding: 20px 0;
     font-size: 23px;
   }
