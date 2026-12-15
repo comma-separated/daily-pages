@@ -151,22 +151,6 @@ a:hover {
   text-decoration: underline;
 }
 
-.share-button {
-  appearance: none;
-  padding: 0;
-  border: 0;
-  background: none;
-  font: inherit;
-  letter-spacing: inherit;
-  text-transform: inherit;
-  color: inherit;
-  cursor: pointer;
-}
-
-.share-button:hover {
-  text-decoration: underline;
-}
-
 .masthead {
   padding: 24px 0 16px;
   text-align: center;
