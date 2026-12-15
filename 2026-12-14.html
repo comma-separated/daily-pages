@@ -24,6 +24,20 @@
   <meta name="apple-mobile-web-app-title" content="MX Daily">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <script src="assets/app.js" defer></script>
+  <style>
+@media print {
+  @page {
+    @top-left { content: "MX Daily"; }
+    @top-center { content: "понедельник, 14 декабря 2026"; }
+    @top-right { content: "Выпуск № 002"; }
+  }
+  @page :first {
+    @top-left { content: none; }
+    @top-center { content: none; }
+    @top-right { content: none; }
+  }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
