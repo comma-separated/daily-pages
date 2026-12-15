@@ -255,7 +255,7 @@ a:hover {
 
 .dek {
   max-width: 840px;
-  margin: 0;
+  margin: 0 0 24px;
   font-size: 21px;
   line-height: 1.5;
   color: var(--muted);
