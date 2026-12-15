@@ -1,4 +1,4 @@
-const CACHE_NAME = "mx-daily-617ec32dbb";
+const CACHE_NAME = "mx-daily-49b7d6f902";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
