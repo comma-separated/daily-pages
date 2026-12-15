@@ -5,6 +5,13 @@
   <description>Личная газета о работе, науке, городе и безопасности ИИ</description>
   <language>ru</language>
   <item>
+      <title>Skydive и Gemini Agent: агенты переходят от диалога к действиям — выпуск № 003</title>
+      <link>https://daily.mxmv.ru/2026-12-15.html</link>
+      <guid>https://daily.mxmv.ru/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 05:15:00 GMT</pubDate>
+      <description>OpenAI открыла Skydive в ChatGPT для macOS: модель непрерывно получает видеопоток экрана и управляет курсором и приложениями. Google запустила Gemini Agent в четырёх странах: он работает с Gmail, Calendar, Drive и Google Pay в изолированных ВМ Agent Compute Engine. Обе системы требуют подтверждения чувствительных действий; оценки скорости и доступность — вендорские.</description>
+    </item>
+<item>
       <title>OpenAI и Anthropic нашли слабости в основаниях криптографии — выпуск № 002</title>
       <link>https://daily.mxmv.ru/2026-12-14.html</link>
       <guid>https://daily.mxmv.ru/2026-12-14.html</guid>
