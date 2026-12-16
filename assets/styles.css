@@ -287,6 +287,18 @@ a:hover {
   color: var(--rule);
 }
 
+.kicker-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.kicker-row .kicker {
+  margin: 0;
+}
+
 .lead h1 {
   max-width: 1050px;
   margin: 0 0 22px;
@@ -494,7 +506,7 @@ figcaption {
   border-top: 1px solid var(--rule);
 }
 
-.note .kicker {
+.note .kicker-row {
   margin-bottom: 8px;
 }
 
@@ -553,20 +565,14 @@ figcaption {
 
 /* Share */
 
-.has-anchor {
-  position: relative;
-}
-
 .link-anchor {
-  position: absolute;
-  top: 2px;
-  right: 0;
+  position: relative;
+  flex: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 26px;
-  height: 26px;
-  margin: -4px -4px 0 0;
+  width: 15px;
+  height: 15px;
   color: var(--muted);
   opacity: 0.55;
   transition: opacity 0.15s ease, color 0.15s ease;
@@ -582,26 +588,11 @@ figcaption {
 .link-anchor::after {
   content: "";
   position: absolute;
-  inset: -10px;
+  inset: -14px;
 }
 
-.lead.has-anchor .link-anchor {
-  top: 42px;
-}
-
-.feature.has-anchor .link-anchor {
-  top: 44px;
-}
-
-@media (max-width: 760px) {
-  .lead.has-anchor .link-anchor,
-  .feature.has-anchor .link-anchor {
-    top: 32px;
-  }
-}
-
-.has-anchor:hover .link-anchor,
-.has-anchor:focus-within .link-anchor,
+.kicker-row:hover .link-anchor,
+.link-anchor:hover,
 .link-anchor:focus-visible {
   opacity: 1;
   color: var(--accent);
@@ -1302,7 +1293,7 @@ figcaption {
     padding: 12pt 0 14pt;
   }
 
-  .note .kicker {
+  .note .kicker-row {
     margin-bottom: 4pt;
   }
 

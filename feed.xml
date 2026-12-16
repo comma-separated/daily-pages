@@ -5,6 +5,13 @@
   <description>Личная газета о работе, ИИ и ИБ, науке, математике, городе</description>
   <language>ru</language>
   <item>
+      <title>OpenAI заявила о доказательстве гипотезы Била и новом доказательстве теоремы Ферма — выпуск № 004</title>
+      <link>https://daily.mxmv.ru/2026-12-16.html</link>
+      <guid>https://daily.mxmv.ru/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 05:15:00 GMT</pubDate>
+      <description>14 декабря в репозитории openai/math появились четыре рукописи семейства «Beal’s conjecture and powerful progressions». Основная утверждает доказательство гипотезы Била; случай равных показателей даёт новое доказательство Великой теоремы Ферма. Для гипотезы Била и теоремы Ферма в репозитории есть Lean-формализация, но её доказательство отличается от доказательства в статье; рукописи не рецензированы, а OpenAI называет их «сырыми исследовательскими данными».</description>
+    </item>
+<item>
       <title>Skydive и Gemini Agent: агенты переходят от диалога к действиям — выпуск № 003</title>
       <link>https://daily.mxmv.ru/2026-12-15.html</link>
       <guid>https://daily.mxmv.ru/2026-12-15.html</guid>
