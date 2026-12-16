@@ -355,7 +355,8 @@ figcaption {
   margin: 0 0 1em;
 }
 
-.lead-body > p:first-child::first-letter {
+.lead-body > p:first-child:not(.has-dropcap)::first-letter,
+.lead-body > p:first-child .dropcap {
   float: left;
   margin: 10px 9px 0 0;
   font-family: var(--display);
@@ -998,7 +999,8 @@ figcaption {
     hyphens: none;
   }
 
-  .lead-body > p:first-child::first-letter {
+  .lead-body > p:first-child:not(.has-dropcap)::first-letter,
+  .lead-body > p:first-child .dropcap {
     margin-top: 6px;
   }
 
