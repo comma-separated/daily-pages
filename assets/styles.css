@@ -151,6 +151,12 @@ a:hover {
   text-decoration: underline;
 }
 
+.topbar-date-short,
+.topbar-issue-short,
+.topbar-home-short {
+  display: none;
+}
+
 .masthead {
   padding: 24px 0 16px;
   text-align: center;
@@ -1078,15 +1084,26 @@ figcaption {
 
 @media (max-width: 480px) {
   .topbar {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 6px 10px;
+    gap: 10px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
   }
 
   .topbar nav {
-    grid-column: 1 / -1;
-    justify-content: flex-end;
-    gap: 14px;
+    gap: 12px;
+  }
+
+  .topbar-date-full,
+  .topbar-issue-full,
+  .topbar-home-full,
+  .topbar-site {
+    display: none;
+  }
+
+  .topbar-date-short,
+  .topbar-issue-short,
+  .topbar-home-short {
+    display: inline;
   }
 }
 

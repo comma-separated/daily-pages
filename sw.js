@@ -1,12 +1,12 @@
-const CACHE_NAME = "mx-daily-88390cd476";
+const CACHE_NAME = "mx-daily-b0c3089f39";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./2026-12-18.html",
   "./archive.html",
   "./manifest.webmanifest",
-  "./assets/styles.css",
-  "./assets/app.js",
+  "./assets/styles.css?v=d1a837120b",
+  "./assets/app.js?v=a7f0120b9e",
   "./assets/favicon.svg",
   "./assets/apple-touch-icon.png",
   "./assets/icon-192.png",
