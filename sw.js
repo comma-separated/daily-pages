@@ -1,4 +1,4 @@
-const CACHE_NAME = "mx-daily-d3d64fd627";
+const CACHE_NAME = "mx-daily-dc11e7d4bb";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -12,7 +12,7 @@ const PRECACHE_URLS = [
   "./assets/icon-192.png",
   "./assets/icon-512.png",
   "./assets/icon-maskable-512.png",
-  "./assets/img/mistral-logo.svg",
+  "./assets/img/mistral-5.png",
   "./assets/img/dna-fragment.png"
 ];
 const ROOT_URL = new URL("./", self.location.href).href;
