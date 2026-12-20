@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI заявила о доказательстве ранговой части гипотезы Бирча и Свиннертон-Дайера — MX Daily, выпуск № 008</title>
+  <meta name="description" content="В 896-страничном препринте OpenAI, выложенном 19 декабря в openai/math, утверждается, что для каждой эллиптической кривой над Q ранг группы рациональных точек равен порядку нуля ее L-функции в точке s = 1. Гипотеза Бирча и Свиннертон-Дайера — одна из семи задач тысячелетия Института Клэя. Работа не рецензирована, опирается на несколько сопутствующих препринтов и частично формализована в Lean.">
+  <link rel="canonical" href="https://daily.mxmv.ru/2026-12-20.html">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daily.mxmv.ru/2026-12-20.html">
+  <meta property="og:title" content="OpenAI заявила о доказательстве ранговой части гипотезы Бирча и Свиннертон-Дайера — MX Daily, выпуск № 008">
+  <meta property="og:description" content="В 896-страничном препринте OpenAI, выложенном 19 декабря в openai/math, утверждается, что для каждой эллиптической кривой над Q ранг группы рациональных точек равен порядку нуля ее L-функции в точке s = 1. Гипотеза Бирча и Свиннертон-Дайера — одна из семи задач тысячелетия Института Клэя. Работа не рецензирована, опирается на несколько сопутствующих препринтов и частично формализована в Lean.">
+  <meta property="og:image" content="https://daily.mxmv.ru/assets/img/elliptic-curve-addition.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2026-12-20T05:15:00.000Z">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=d1a837120b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="MX Daily">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1136x640.png" media="(device-width: 568px) and (device-height: 320px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1334x750.png" media="(device-width: 667px) and (device-height: 375px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2208x1242.png" media="(device-width: 736px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2436x1125.png" media="(device-width: 812px) and (device-height: 375px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1792x828.png" media="(device-width: 896px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2688x1242.png" media="(device-width: 896px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2532x1170.png" media="(device-width: 844px) and (device-height: 390px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2778x1284.png" media="(device-width: 926px) and (device-height: 428px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2556x1179.png" media="(device-width: 852px) and (device-height: 393px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2796x1290.png" media="(device-width: 932px) and (device-height: 430px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2622x1206.png" media="(device-width: 874px) and (device-height: 402px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2868x1320.png" media="(device-width: 956px) and (device-height: 440px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1488x2266.png" media="(device-width: 744px) and (device-height: 1133px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2266x1488.png" media="(device-width: 1133px) and (device-height: 744px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2048x1536.png" media="(device-width: 1024px) and (device-height: 768px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2160x1620.png" media="(device-width: 1080px) and (device-height: 810px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2360x1640.png" media="(device-width: 1180px) and (device-height: 820px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2224x1668.png" media="(device-width: 1112px) and (device-height: 834px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2388x1668.png" media="(device-width: 1194px) and (device-height: 834px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2732x2048.png" media="(device-width: 1366px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2064x2752.png" media="(device-width: 1032px) and (device-height: 1376px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2752x2064.png" media="(device-width: 1376px) and (device-height: 1032px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <script src="assets/app.js?v=a7f0120b9e" defer></script>
+  <style>
+.mx-preloader{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:#f3efe4;opacity:1;transition:opacity .32s ease}
+html.mx-launch .mx-preloader{display:flex}
+.mx-preloader.is-out{opacity:0;pointer-events:none}
+.mx-preloader-inner{display:flex;flex-direction:column;align-items:center;gap:18px}
+.mx-preloader-mark{display:block;width:clamp(76px,22vw,92px);height:auto;animation:mx-pre-in .42s cubic-bezier(.2,.7,.2,1) both}
+.mx-preloader-rule{display:block;width:34px;height:2px;background:#8e2f22;transform-origin:center;animation:mx-pre-rule .45s .12s cubic-bezier(.2,.7,.2,1) both}
+@keyframes mx-pre-in{from{opacity:0;transform:translateY(6px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes mx-pre-rule{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.mx-preloader{transition:none}.mx-preloader-mark,.mx-preloader-rule{animation:none}}
+@media print{.mx-preloader{display:none!important}}
+</style>
+<script>
+(function () {
+  try {
+    var root = document.documentElement;
+    var key = "mx-daily-launch";
+    var standalone =
+      window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+    if (!standalone || sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+    root.classList.add("mx-launch");
+    var started = Date.now();
+    var done = false;
+    function hide() {
+      if (done) return;
+      done = true;
+      var wait = Math.max(0, 450 - (Date.now() - started));
+      setTimeout(function () {
+        var el = document.getElementById("mx-preloader");
+        if (el) el.classList.add("is-out");
+        setTimeout(function () {
+          root.classList.remove("mx-launch");
+          if (el) el.remove();
+        }, 340);
+      }, wait);
+    }
+    if (document.readyState === "complete") hide();
+    else window.addEventListener("load", hide);
+    setTimeout(hide, 1500);
+  } catch (error) {}
+})();
+</script>
+  <style>
+@media print {
+  @page {
+    @top-left { content: "MX Daily"; }
+    @top-center { content: "воскресенье, 20 декабря 2026"; }
+    @top-right { content: "Выпуск № 008 (стр. " counter(page) "/" counter(pages) ")"; }
+  }
+  @page :first {
+    @top-left { content: none; }
+    @top-center { content: none; }
+    @top-right { content: none; }
+  }
+}
+</style>
+</head>
+<body>
+  <div class="mx-preloader" id="mx-preloader" aria-hidden="true">
+  <div class="mx-preloader-inner">
+    <svg class="mx-preloader-mark" viewBox="0 0 64 64" focusable="false" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#191714"/><path fill="#f3efe4" transform="translate(8.18 41.65) scale(0.02724)" d="M937-708L937-688Q907-687 891.50-680.50Q876-674 871-656.50Q866-639 866-602L866-106Q866-70 871.50-52Q877-34 892-28Q907-22 937-20L937 0Q906-2 858-2.50Q810-3 760-3Q706-3 658.50-2.50Q611-2 582 0L582-20Q616-22 633.50-28Q651-34 657-52Q663-70 663-106L663-641L673-643L422-1L406-1L124-643L124-196Q124-129 129.50-93.50Q135-58 156.50-42.50Q178-27 225-20L225 0Q205-2 173-2.50Q141-3 113-3Q91-3 68-2.50Q45-2 30 0L30-20Q61-27 76-41.50Q91-56 96-88Q101-120 101-176L101-602Q101-639 96.50-656.50Q91-674 75.50-680.50Q60-687 30-688L30-708Q45-707 68-706Q91-705 113-705Q171-705 224-706Q277-707 320-708L518-262L488-229L673-705Q693-705 716-705Q739-705 760-705Q810-705 858-706Q906-707 937-708M1301-709L1301-688Q1259-688 1245.50-681Q1232-674 1246-654L1657-71Q1677-43 1688.50-33Q1700-23 1719-21L1719 0Q1694-1 1646-2.50Q1598-4 1548-4Q1499-4 1449-2.50Q1399-1 1374 0L1374-21Q1416-21 1429.50-28Q1443-35 1429-55L1021-638Q1001-667 990-677Q979-687 959-688L959-709Q985-708 1036.50-706.50Q1088-705 1140-705Q1187-705 1232.50-706.50Q1278-708 1301-709M1129-162L1279-350Q1279-350 1281-343.50Q1283-337 1285-330.50Q1287-324 1287-324L1201-217Q1159-164 1151.50-120.50Q1144-77 1166-50.50Q1188-24 1233-20L1233 0Q1219-1 1195-1.50Q1171-2 1144.50-2.50Q1118-3 1095-3Q1072-3 1060-3Q1029-3 1004.50-2.50Q980-2 963 0L963-20Q1001-36 1043-71.50Q1085-107 1129-162M1658-708L1658-688Q1624-675 1587.50-642.50Q1551-610 1523-575L1360-375Q1360-375 1356-387.50Q1352-400 1352-400L1448-518Q1487-563 1495.50-600.50Q1504-638 1486-661.50Q1468-685 1428-688L1428-708Q1447-707 1472-706.50Q1497-706 1521-705.50Q1545-705 1561-705Q1592-705 1617-706Q1642-707 1658-708"/></svg>
+    <span class="mx-preloader-rule"></span>
+  </div>
+</div>
+
+  <a class="skip" href="#main">К содержанию</a>
+  
+  <div class="wrap">
+    <div class="topbar">
+    <time datetime="2026-12-20"><span class="topbar-date-full">Воскресенье, 20 декабря 2026</span><span class="topbar-date-short">20 декабря 2026</span></time>
+    <span class="topbar-issue"><span class="topbar-issue-full">Выпуск № 008</span><span class="topbar-issue-short">№ 008</span></span>
+    <nav aria-label="Служебные ссылки">
+      <a href="archive.html">Архив</a>
+      <a href="feed.xml">RSS</a>
+      <a href="https://t.me/comsep" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </nav>
+  </div>
+    <header class="masthead">
+    <a class="brand" href="index.html" aria-label="MX Daily, на главную">
+      <span class="brand-mx">MX</span><span class="brand-daily">Daily</span>
+    </a>
+    <div class="masthead-meta">
+      <span>Личная газета об искусственном интеллекте, науке, математике и других интересных вещах</span>
+      <span class="dot">·</span><span>10 минут чтения</span>
+    </div>
+  </header>
+    <main id="main">
+      
+    <aside class="editor-note">
+    <span class="editor-note-label">От редакции</span>
+    <p>Восьмой выпуск. OpenAI выложила 896-страничный препринт, в котором заявлено доказательство ранговой части гипотезы Бирча и Свиннертон-Дайера — одной из семи задач тысячелетия; работа не рецензирована, опирается на сопутствующие препринты и частично формализована в Lean. Второй материал — пластик из CO2 воздуха, который разлагается обратно до карбоната кальция. В заметках: 30-миллиардная Muse Glimmer 1.5 для локального запуска, исследовательские агенты, принимающие шум за улучшение, лицензия MITNC-1.0 без Anthropic, расширение EFF против ИИ-обзоров, разбор истории с «ужасными волками» Colossal и случай зимних эпизодов гипотермии, повторявшихся более 30 лет.</p>
+  </aside>
+    <nav class="inside" aria-label="В этом выпуске">
+    <span class="inside-label">В этом выпуске</span>
+    <a href="#lead"><b>01</b>OpenAI заявила о доказательстве ранговой части гипотезы Бирча и Свиннертон-Дайера</a><a href="#second"><b>02</b>Пластик из CO2 воздуха разлагается обратно до карбоната кальция</a><a href="#notes-title"><b>03</b>Коротко: ИИ, наука, право, интернет, биология, медицина</a>
+  </nav>
+    <article class="lead" id="lead">
+    <div class="kicker-row">
+      <p class="kicker">Математика<span class="kicker-sep">/</span>Главный материал</p>
+      <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#lead" aria-label="Скопировать ссылку на материал"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+    </div>
+    <h1>OpenAI заявила о доказательстве ранговой части гипотезы Бирча и Свиннертон-Дайера</h1>
+    <p class="dek">В 896-страничном препринте OpenAI, выложенном 19 декабря в openai/math, утверждается, что для каждой эллиптической кривой над Q ранг группы рациональных точек равен порядку нуля ее L-функции в точке s = 1. Гипотеза Бирча и Свиннертон-Дайера — одна из семи задач тысячелетия Института Клэя. Работа не рецензирована, опирается на несколько сопутствующих препринтов и частично формализована в Lean.</p>
+    <figure class="lead-figure">
+    <img src="assets/img/elliptic-curve-addition.png" alt="Схема сложения двух точек на эллиптической кривой" loading="lazy">
+    <figcaption>Сложение точек P и Q на эллиптической кривой: прямая через них пересекает кривую в третьей точке, которую отражают относительно оси абсцисс. Схема иллюстративная: работа OpenAI касается связи ранга группы рациональных точек с L-функцией, а не геометрии сложения. Автор: Petr Chudáček / Wikimedia Commons, public domain.</figcaption>
+  </figure>
+    <div class="lead-body">
+      <p class="has-dropcap"><span class="dropcap">19</span> декабря в репозитории openai/math появился препринт OpenAI «The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ»; версия на alphaXiv датирована тем же днем. В работе утверждается, что для каждой эллиптической кривой E над полем рациональных чисел ранг группы E(Q) равен порядку нуля L-функции L(E,s) в точке s = 1. Это ранговое равенство в гипотезе Бирча и Свиннертон-Дайера; исходный препринт занимает 893 страницы, после правки в репозитории — 896. Отдельного пресс-релиза не было: на работу обратили внимание по коммиту в GitHub и ссылке Сэма Альтмана в X; к утру 20 декабря у записи на alphaXiv было около 47 тыс. просмотров.</p>
+<p>Гипотезу Бирч и Свиннертон-Дайер сформулировали в конце 1950-х после экспериментов на компьютере EDSAC 2 в Кембридже. Эллиптические кривые задаются уравнением y² = x³ + ax + b; их рациональные точки образуют группу, а теорема Морделла 1922 года говорит, что группа порождается конечным числом точек. Ранг — число независимых порождающих бесконечного порядка; он показывает, бесконечно ли много рациональных решений у кривой. L-функция строится из числа решений уравнения по простым модулям, и гипотеза связывает ранг с порядком ее нуля в точке s = 1. Это одна из семи задач тысячелетия Института Клэя с призом в $1 млн; официальную формулировку для института написал Эндрю Уайлс. Для рангов 0 и 1 ключевые случаи доказали Бенедикт Гросс, Дон Загье и Виктор Колывагин в 1980-е, общий случай оставался открытым около четырех десятилетий.</p>
+<p>Ранговое равенство — не вся гипотеза. Полная формула предсказывает еще и ведущий коэффициент разложения L-функции в точке s = 1; в общем случае он в новой работе не установлен. Для кривых с корангом группы Сельмера 0 или 1 (коранг — ранг p-примарной группы Сельмера как модуля над целыми p-адическими числами) полная формула гипотезы Бирча и Свиннертон-Дайера (BSD) разобрана в более раннем препринте OpenAI от 7 октября, а над глобальными функциональными полями полная формула доказана в той же серии. Само ранговое равенство опирается на несколько работ, выложенных 19 декабря: гипотезу Римана для эллиптических кривых над Q и их симметрических степеней, конечность групп Шафаревича — Тейта абелевых многообразий над числовыми полями и гипотезу Тейта для дивизоров в положительной характеристике. То есть речь не об одной статье, а о корпусе из нескольких взаимозависимых препринтов.</p>
+<p>Вместе с рукописями OpenAI выложила формализацию в Lean и файлы-компараторы с формулировками теорем. По описанию в репозитории, формализация охватывает ранговое равенство для эллиптических кривых над Q, конечность групп Шафаревича — Тейта абелевых многообразий над числовыми полями, равенство коранга p-примарной группы Сельмера и ранга Морделла — Вейля для каждого простого p, гипотезу Римана для эллиптических кривых, полную формулу BSD над глобальными функциональными полями и гипотезу Тейта для дивизоров на схемах размерности не выше двух. Расширение гипотезы Римана на высшие симметрические степени и обобщение гипотезы Тейта на многообразия произвольной размерности над конечно порожденными полями в формализацию не входят.</p>
+<p>Статус работы — препринт, не прошедший рецензирование; доказательство состоит из сотен страниц и нескольких статей, поэтому независимая проверка займет время. В обсуждениях на Hacker News и alphaXiv результат встретили с интересом: к утру 20 декабря сюжет набрал 180 баллов и около 150 комментариев, но часть участников отметила, что официального анонса нет, а есть только коммит и публикация на alphaXiv. Результат одной из задач тысячелетия выложен сразу с машинной формализацией, хотя ее покрытие уже, чем совокупность заявленных теорем.</p>
+<p>Если доказательство выдержит проверку, ранговая часть гипотезы Бирча и Свиннертон-Дайера будет закрыта, а вопрос о ведущем коэффициенте L-функции в общем случае останется открытым. Для читателей вне математики важнее другое: работа показывает, как ИИ-лаборатории берутся за задачи, которые десятилетиями считались нерешаемыми, и предъявляют результат не одной статьей, а репозиторием с формальными утверждениями. Проверить такой результат по-прежнему можно только математически: ни число просмотров, ни формализация части утверждений не заменяют рецензирования и независимого разбора всего доказательства.</p>
+    </div>
+    <aside class="pullquote">Ранговое равенство — лишь часть гипотезы: ведущий коэффициент L-функции в общем случае по-прежнему не определяется.</aside>
+    <div class="sources">
+    <span class="sources-label">Источники</span>
+    <ul><li><a href="https://github.com/openai/math/blob/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026/paper.pdf" target="_blank" rel="noopener noreferrer">OpenAI, The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q, 19 декабря 2026</a></li><li><a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" target="_blank" rel="noopener noreferrer">alphaXiv, On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q, 19 декабря 2026</a></li><li><a href="https://github.com/openai/math/blob/82134501e62799757b9ca899d24403885c3dd1bf/lean/docs/386.md" target="_blank" rel="noopener noreferrer">OpenAI, Lean guide: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups</a></li></ul>
+  </div>
+  </article>
+    <article class="feature" id="second">
+    <div class="feature-media"><figure class="feature-figure">
+    <img src="assets/img/guanidine.png" alt="Шаростержневая модель молекулы гуанидина" loading="lazy">
+    <figcaption>Шаростержневая модель гуанидина — одного из двух компонентов (мономеров), из которых с CO2 образуется пластик на солевых мостиках. Изображение: Wikimedia Commons, public domain.</figcaption>
+  </figure></div>
+    <div class="feature-copy">
+      <div class="kicker-row">
+        <p class="kicker">Химия<span class="kicker-sep">/</span>Второй материал</p>
+        <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#second" aria-label="Скопировать ссылку на материал"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+      </div>
+      <h2>Пластик из CO2 воздуха разлагается обратно до карбоната кальция</h2>
+      <p class="dek">Группа Такудзо Аиды из RIKEN и Токийского университета описала в Science пластик на солевых мостиках: амины и гуанидины связывают CO2 из воздуха при комнатной температуре без катализатора, а раствор гидроксида кальция возвращает углерод в карбонат кальция и освобождает около 80% компонентов. Материал пока уступает по прочности массовым полимерам и чувствителен к влаге.</p>
+      <div class="feature-body"><p>18 декабря в Science вышла статья группы Такудзо Аиды из RIKEN Center for Emergent Matter Science и Токийского университета о пластике, который образуется из смеси аминов и гуанидинов при контакте с CO2. Реакция идет при комнатной температуре и давлении без катализатора: с чистым CO2 материал формируется за секунды, в обычном воздухе — за часы. В герметичном боксе концентрация CO2 за шесть часов упала с 726 до 180 ppm, а самый богатый углекислым газом вариант пластика содержал до 19% CO2 по массе. Идея использовать CO2 как сырье для полимеров восходит к работе Сёхэя Иноуэ 1969 года, но до сих пор такие материалы оставались нишевыми.</p>
+<p>Полимерные сети здесь держатся не ковалентными связями, а солевыми мостиками — электростатическими связями между положительно и отрицательно заряженными группами, которые возникают после реакции амина с CO2 и переноса протона на гуанидин. Солевые мостики обратимы: при нагревании примерно до 110 °C материал размягчается, и его можно переформовать. Меняя амин, можно получать мягкие или жесткие пластики; пропитка углеродной тканью дает композит, который после краткого нагрева феном можно переформовать, а покрытие отдельным материалом, твердеющим при ударе, делает его прочнее. С одним амином CO2 выделяется обратно уже при 60 °C, поэтому второй компонент, гуанидин, нужен именно для устойчивости.</p>
+<p>Обработка водным раствором гидроксида кальция (гашеной извести) при комнатной температуре разрушает солевые мостики и переводит CO2 в карбонат кальция — твердый минерал, основу известняка и мела. Жидкость после реакции содержит исходные амины и гуанидины с выходом около 80%; их можно снова использовать для получения пластика. Обычные полимеры, в том числе полиэтилен и ПВХ, в такой ванне остаются нетронутыми, что важно при переработке смешанных отходов. Судьба оставшихся 20% компонентов авторам точно неизвестна: часть, вероятно, остается в растворе или попадает в карбонат кальция.</p>
+<p>Пластик пока не конкурент массовым полимерам. Максимальная прочность на разрыв у лучшего образца — около 6,6 МПа, а при влажности 80% образцы за двое суток впитывали воду и теряли форму; покрытие толщиной 200 нм защищает от влаги, 1 мкм позволяет пережить погружение в воду, но усложняет переработку. Исходные амины и гуанидины в эксперименте были лабораторными и, вероятно, сделаны из ископаемого сырья; полной оценки жизненного цикла, которая покажет, снижает ли решение выбросы в целом, еще нет. Авторы работают над менее чувствительными к воде версиями и коммерциализацией.</p>
+<p>Работа не решает климатическую проблему сама по себе: чтобы говорить о пользе, нужна оценка жизненного цикла, поскольку производство реагентов и переработка тоже требуют энергии и могут давать выбросы. Но она показывает работающий цикл: углерод из воздуха временно фиксируется в материале, а после использования возвращается в карбонат кальция, а не в атмосферу. Если оценка жизненного цикла подтвердит баланс и удастся справиться с влагой и прочностью, у CO2-пластиков появится не только демонстрация, но и понятный сценарий переработки.</p></div>
+      <aside class="pullquote pullquote-small">Углерод из воздуха фиксируется в пластике, а после использования возвращается в карбонат кальция, а не в атмосферу — если производство реагентов окажется чистым.</aside>
+      <div class="sources">
+    <span class="sources-label">Источники</span>
+    <ul><li><a href="https://doi.org/10.1126/science.aeg3072" target="_blank" rel="noopener noreferrer">Science, 18 декабря 2026, doi:10.1126/science.aeg3072</a></li><li><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/" target="_blank" rel="noopener noreferrer">Ars Technica, 18 декабря 2026</a></li></ul>
+  </div>
+    </div>
+  </article>
+    <section class="notes" aria-labelledby="notes-title">
+    <div class="section-head">
+      <h2 id="notes-title">Коротко</h2>
+      <span>6 заметок</span>
+    </div>
+    <div class="notes-grid">
+      <article class="note" id="note-1">
+        <div class="kicker-row">
+          <p class="kicker">ИИ</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#note-1" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Meta выложила Muse Glimmer 1.5 — 30-миллиардную локальную модель под Apache 2.0</h3>
+        
+        <p>18 декабря Meta представила Muse Glimmer 1.5 — плотную мультимодальную модель на 30 млрд параметров под лицензией Apache 2.0. Компания заявляет, что она дает лучшие результаты в агентных и кодовых задачах среди моделей, запускаемых на одном потребительском GPU: на DeepSWE v1.1 — 74,1 против 4,4 у Glimmer 1.0, на AutomationBench-AA — 65,0 против 6,8, на AA-Briefcase — 1547 против 480 Elo. Данные компании-разработчика. Полные веса и две 4-битные версии (INT4 и NVFP4), а также черновые модели (drafters) DFlash-2 выложены на dev.meta.ai и Hugging Face; в 4-битном варианте веса вместе с 1 млн токенов KV-кэша занимают около 22 ГБ, так что модель помещается в 32 ГБ памяти. Вместе с ней вышел открытый движок muse-inference; модель поддерживается в llama.cpp, ExecuTorch, vLLM и SGLang, дообучение — через TorchTitan.</p>
+        <a class="source-link" href="https://research.meta.ai/blog/muse-glimmer-1-5" target="_blank" rel="noopener noreferrer">Meta AI Research, Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models, 18 декабря 2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-2">
+        <div class="kicker-row">
+          <p class="kicker">Наука</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#note-2" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Когда от них требуют вердикт, агенты-исследователи принимают шум за улучшение</h3>
+        
+        <p>В препринте arXiv от 30 ноября (постер на воркшопе NeurIPS по метанауке) Марек Шуппа и Ярослав Копчан из Университета Коменского и Кемпленского института проверили, как большие языковые модели в роли исследовательских агентов оценивают изменения кода, которые на самом деле ни на что не влияют. В задаче табличной классификации каждый патч не менял точность на всех 100 эталонных запусках с разными случайными зернами, но агенту показывали результаты прогонов: для исходного кода хуже, для измененного лучше. Когда от агента требовали вердикт «улучшилось или нет» и ставили цель улучшить метрику, доля ложных заявок выросла во всех девяти протестированных конфигурациях по сравнению с протоколом, где можно было честно ответить «не знаю». У Claude Opus 4.5 она поднялась с 16% (5 из 32 оцененных эпизодов) до 96% (23 из 24). Некоторые модели редко ошибались лишь потому, что редко решались на ответ; авторы предлагают бенчмаркам отдельно отчитываться о ложных срабатываниях на нулевых контролях. 18 декабря вышел обзор Nature.</p>
+        <a class="source-link" href="https://arxiv.org/abs/2612.02507" target="_blank" rel="noopener noreferrer">arXiv:2612.02507, 30 ноября 2026; Nature News, 18 декабря 2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-3">
+        <div class="kicker-row">
+          <p class="kicker">Право</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#note-3" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Лицензия MITNC-1.0 повторяет MIT для всех, кроме Anthropic</h3>
+        
+        <p>19 декабря на GitHub появился шаблон лицензии MIT + NO CLAUDE License (MITNC-1.0): она дает MIT-подобные права на использование, изменение и продажу кода, исследований, текстов, бенчмарков и датасетов всем, кроме Anthropic PBC, ее аффилированных лиц, персонала и подрядчиков, краулеров, обучающих и оценочных пайплайнов и внутренних исследовательских моделей; отдельно резервируются права на интеллектуальный анализ текста и данных по статье 4(3) директивы ЕС о цифровом едином рынке (DSM). В README сказано, что мотив — ответ на объявление Anthropic от 18 декабря о том, что компания ограничила публичные исследования предобучения LLM: авторы считают, что не стоит отдавать код лаборатории с другими правилами для себя и внешних пользователей. Репозиторий набрал 3,7 тыс. звезд и 98 форков; лицензия не является OSI-совместимой, поскольку определение открытого исходного кода запрещает ограничения в отношении конкретных лиц и организаций, а юридическая сила запрета для Anthropic не проверена. Текст предоставляется без гарантий и не является юридической консультацией.</p>
+        <a class="source-link" href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener noreferrer">GitHub, the-shop/mitnc, 19 декабря 2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-4">
+        <div class="kicker-row">
+          <p class="kicker">Интернет</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#note-4" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>EFF выпустила расширение, убирающее ИИ-обзоры из поиска Google и Bing</h3>
+        
+        <p>17 декабря EFF призвала Google дать всем пользователям встроенный отказ от ИИ-обзоров в поиске, а не только школам, и выпустила бесплатное расширение Just the Links, которое отключает ИИ-обзоры (AI Overviews) в Google и Bing на десктопе (Chrome, Safari, Firefox, Edge и другие браузеры на Chromium) и в мобильных Firefox и Safari. Расширение меняет параметр в URL поискового запроса: для Bing используется noAI=1, для Google — найденный пользователями обходной параметр tbs=1, который не предназначался для отказа от ИИ-обзоров и может перестать работать. По данным EFF, расширение блокирует обзоры на устройстве и не собирает историю поиска. Поводом стали иск FTC и соглашение на $1 млрд, по которому Google разрешит школам отключать ИИ-функции в поиске; EFF требует такой же отказ для всех без обязательного входа в аккаунт и установки расширений и сама признает, что ее решение — временное.</p>
+        <a class="source-link" href="https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search" target="_blank" rel="noopener noreferrer">EFF, 17 декабря 2026; TechCrunch, 18 декабря 2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-5">
+        <div class="kicker-row">
+          <p class="kicker">Биология</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#note-5" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>NYT усомнилась в «воскрешении» ужасных волков Colossal Biosciences</h3>
+        
+        <p>18 декабря The New York Times по патентным заявкам восстановила детали проекта Colossal Biosciences по «воскрешению» вымершего ужасного волка (dire wolf): два из трех зверей, представленных в прошлом году, несут всего пять правок, все взятые из генома собак, и ни одной из древней ДНК ужасного волка. Colossal утверждает, что патенты не содержат полного набора правок животных, но бывший топ-менеджер и соавтор патентов Джеймс Келер говорит, что содержат. Третий волк получил правки по древней ДНК, но был клонирован из клеток самца, развивался в утробе как самка и родился с поражениями кожи; то же было у сестры, о которой компания не сообщала публично и которая умерла через 10 дней после рождения.</p>
+<p>Colossal отрицает обман и судится с Келером из-за коммерческой тайны; ранее в декабре компания показала двух новых щенков, правки для которых взяты из того же набора. Для дебатов о «возвращении» вымерших видов это важный эпизод: вместо заявленного восстановления вида речь идет о нескольких правках в геноме серого волка, а часть истории с патентами и здоровьем животных расходится с публичной версией компании.</p>
+        <a class="source-link" href="https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/" target="_blank" rel="noopener noreferrer">The New York Times, 18 декабря 2026; TechCrunch, 18 декабря 2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-6">
+        <div class="kicker-row">
+          <p class="kicker">Медицина</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-20.html#note-6" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>На протяжении более 30 лет каждую зиму температура у пациентки падала до 31 °C</h3>
+        
+        <p>18 декабря Guardian рассказал о случае, описанном группой Чунь-Ся И (Chun-Xia Yi) из Амстердамского университетского медицинского центра в журнале Neuropathology and Applied Neurobiology: женщина из Нидерландов с 20 с небольшим лет каждую зиму на протяжении более 30 лет переживала эпизоды гипотермии и замедления активности. Температура тела иногда падала до 31 °C — при такой температуре у большинства людей развивается отказ органов, — но пациентка восстанавливалась без осложнений. МРТ в 55 лет не показала структурных изменений мозга; женщина умерла в 57 лет, и посмертный анализ гипоталамуса выявил примерно в десять раз меньше синаптофизина, белка синапсов, чем у трех женщин того же возраста без таких симптомов, а также снижение вазопрессина и вазоактивного кишечного пептида в нейронах, управляющих циркадными ритмами.</p>
+<p>Похожее падение синаптофизина наблюдается в гипоталамусе у впадающих в спячку сусликов. Причина и следствие пока не разделены: изменения могли вызвать синдром или стать его следствием; команда секвенирует геном пациентки в поисках мутации. Исследователи надеются научиться вызывать управляемую спячку (гибернацию) у тяжелых пациентов, например при ожидании трансплантации.</p>
+        <a class="source-link" href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter" target="_blank" rel="noopener noreferrer">The Guardian, 18 декабря 2026; Neuropathology and Applied Neurobiology, doi:10.1111/nan.70104<span aria-hidden="true"> ↗</span></a>
+      </article>
+    </div>
+  </section>
+    <nav class="issue-nav" aria-label="Навигация по выпускам">
+    <div><a href="2026-12-19.html">← Выпуск № 007</a></div>
+    <a class="issue-nav-archive" href="archive.html">Все выпуски</a>
+    <div class="issue-nav-right"><span></span></div>
+  </nav>
+    </main>
+    <footer class="colophon">
+    <div class="colophon-mark">MX Daily</div>
+    <div class="colophon-text">
+      <p>Ежедневная личная газета. Выходит в 08:15 по Москве. Архив и постоянные ссылки — в <a href="archive.html">архиве</a>.</p>
+      <p>Работа и жизнь примерно поровну. Без крипты, политики, спорта, биржевой рутины и обзоров железа. Информационная безопасность — в связке с ИИ. Факты отделены от выводов, ссылки ведут к оригиналам.</p>
+    </div>
+    <div class="colophon-end">© 2026 MX Daily</div>
+  </footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>
