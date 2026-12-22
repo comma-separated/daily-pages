@@ -1,8 +1,8 @@
-const CACHE_NAME = "mx-daily-54e05965ac";
+const CACHE_NAME = "mx-daily-2db386edc5";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./2026-12-21.html",
+  "./2026-12-22.html",
   "./archive.html",
   "./manifest.webmanifest",
   "./assets/styles.css?v=d1a837120b",
@@ -12,8 +12,9 @@ const PRECACHE_URLS = [
   "./assets/icon-192.png",
   "./assets/icon-512.png",
   "./assets/icon-maskable-512.png",
-  "./assets/img/chip-die-lunar-lake.jpg",
-  "./assets/img/cattle-grazing-pasture.jpg"
+  "./assets/img/biosafety-lab-usda.jpg",
+  "./assets/img/calabi-yau-manifold.jpg",
+  "./assets/img/library-books-cc0.jpg"
 ];
 const ROOT_URL = new URL("./", self.location.href).href;
 const ASSETS_PREFIX = new URL("./assets/", self.location.href).pathname;

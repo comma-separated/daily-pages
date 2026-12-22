@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic признала соответствие Opus 5.6 порогу CB-2 и выпустила модели с фильтрами — MX Daily, выпуск № 010</title>
+  <meta name="description" content="Anthropic отложила запуск Opus 5.6, пока не усилила биозащиты: без них модель, по признанию компании, соответствует порогу CB-2. Одновременно фильтры ограничили большую часть работ по криптографии, теории чисел и квантовым алгоритмам, а запросы на предобучение языковых моделей уводятся на Opus 5.5.">
+  <link rel="canonical" href="https://daily.mxmv.ru/2026-12-22.html">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daily.mxmv.ru/2026-12-22.html">
+  <meta property="og:title" content="Anthropic признала соответствие Opus 5.6 порогу CB-2 и выпустила модели с фильтрами — MX Daily, выпуск № 010">
+  <meta property="og:description" content="Anthropic отложила запуск Opus 5.6, пока не усилила биозащиты: без них модель, по признанию компании, соответствует порогу CB-2. Одновременно фильтры ограничили большую часть работ по криптографии, теории чисел и квантовым алгоритмам, а запросы на предобучение языковых моделей уводятся на Opus 5.5.">
+  <meta property="og:image" content="https://daily.mxmv.ru/assets/img/biosafety-lab-usda.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2026-12-22T05:15:00.000Z">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=d1a837120b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="MX Daily">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1136x640.png" media="(device-width: 568px) and (device-height: 320px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1334x750.png" media="(device-width: 667px) and (device-height: 375px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2208x1242.png" media="(device-width: 736px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2436x1125.png" media="(device-width: 812px) and (device-height: 375px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1792x828.png" media="(device-width: 896px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2688x1242.png" media="(device-width: 896px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2532x1170.png" media="(device-width: 844px) and (device-height: 390px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2778x1284.png" media="(device-width: 926px) and (device-height: 428px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2556x1179.png" media="(device-width: 852px) and (device-height: 393px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2796x1290.png" media="(device-width: 932px) and (device-height: 430px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2622x1206.png" media="(device-width: 874px) and (device-height: 402px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2868x1320.png" media="(device-width: 956px) and (device-height: 440px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1488x2266.png" media="(device-width: 744px) and (device-height: 1133px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2266x1488.png" media="(device-width: 1133px) and (device-height: 744px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2048x1536.png" media="(device-width: 1024px) and (device-height: 768px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2160x1620.png" media="(device-width: 1080px) and (device-height: 810px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2360x1640.png" media="(device-width: 1180px) and (device-height: 820px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2224x1668.png" media="(device-width: 1112px) and (device-height: 834px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2388x1668.png" media="(device-width: 1194px) and (device-height: 834px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2732x2048.png" media="(device-width: 1366px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2064x2752.png" media="(device-width: 1032px) and (device-height: 1376px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2752x2064.png" media="(device-width: 1376px) and (device-height: 1032px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <script src="assets/app.js?v=a7f0120b9e" defer></script>
+  <style>
+.mx-preloader{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:#f3efe4;opacity:1;transition:opacity .32s ease}
+html.mx-launch .mx-preloader{display:flex}
+.mx-preloader.is-out{opacity:0;pointer-events:none}
+.mx-preloader-inner{display:flex;flex-direction:column;align-items:center;gap:18px}
+.mx-preloader-mark{display:block;width:clamp(76px,22vw,92px);height:auto;animation:mx-pre-in .42s cubic-bezier(.2,.7,.2,1) both}
+.mx-preloader-rule{display:block;width:34px;height:2px;background:#8e2f22;transform-origin:center;animation:mx-pre-rule .45s .12s cubic-bezier(.2,.7,.2,1) both}
+@keyframes mx-pre-in{from{opacity:0;transform:translateY(6px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes mx-pre-rule{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.mx-preloader{transition:none}.mx-preloader-mark,.mx-preloader-rule{animation:none}}
+@media print{.mx-preloader{display:none!important}}
+</style>
+<script>
+(function () {
+  try {
+    var root = document.documentElement;
+    var key = "mx-daily-launch";
+    var standalone =
+      window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+    if (!standalone || sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+    root.classList.add("mx-launch");
+    var started = Date.now();
+    var done = false;
+    function hide() {
+      if (done) return;
+      done = true;
+      var wait = Math.max(0, 450 - (Date.now() - started));
+      setTimeout(function () {
+        var el = document.getElementById("mx-preloader");
+        if (el) el.classList.add("is-out");
+        setTimeout(function () {
+          root.classList.remove("mx-launch");
+          if (el) el.remove();
+        }, 340);
+      }, wait);
+    }
+    if (document.readyState === "complete") hide();
+    else window.addEventListener("load", hide);
+    setTimeout(hide, 1500);
+  } catch (error) {}
+})();
+</script>
+  <style>
+@media print {
+  @page {
+    @top-left { content: "MX Daily"; }
+    @top-center { content: "вторник, 22 декабря 2026"; }
+    @top-right { content: "Выпуск № 010 (стр. " counter(page) "/" counter(pages) ")"; }
+  }
+  @page :first {
+    @top-left { content: none; }
+    @top-center { content: none; }
+    @top-right { content: none; }
+  }
+}
+</style>
+</head>
+<body>
+  <div class="mx-preloader" id="mx-preloader" aria-hidden="true">
+  <div class="mx-preloader-inner">
+    <svg class="mx-preloader-mark" viewBox="0 0 64 64" focusable="false" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#191714"/><path fill="#f3efe4" transform="translate(8.18 41.65) scale(0.02724)" d="M937-708L937-688Q907-687 891.50-680.50Q876-674 871-656.50Q866-639 866-602L866-106Q866-70 871.50-52Q877-34 892-28Q907-22 937-20L937 0Q906-2 858-2.50Q810-3 760-3Q706-3 658.50-2.50Q611-2 582 0L582-20Q616-22 633.50-28Q651-34 657-52Q663-70 663-106L663-641L673-643L422-1L406-1L124-643L124-196Q124-129 129.50-93.50Q135-58 156.50-42.50Q178-27 225-20L225 0Q205-2 173-2.50Q141-3 113-3Q91-3 68-2.50Q45-2 30 0L30-20Q61-27 76-41.50Q91-56 96-88Q101-120 101-176L101-602Q101-639 96.50-656.50Q91-674 75.50-680.50Q60-687 30-688L30-708Q45-707 68-706Q91-705 113-705Q171-705 224-706Q277-707 320-708L518-262L488-229L673-705Q693-705 716-705Q739-705 760-705Q810-705 858-706Q906-707 937-708M1301-709L1301-688Q1259-688 1245.50-681Q1232-674 1246-654L1657-71Q1677-43 1688.50-33Q1700-23 1719-21L1719 0Q1694-1 1646-2.50Q1598-4 1548-4Q1499-4 1449-2.50Q1399-1 1374 0L1374-21Q1416-21 1429.50-28Q1443-35 1429-55L1021-638Q1001-667 990-677Q979-687 959-688L959-709Q985-708 1036.50-706.50Q1088-705 1140-705Q1187-705 1232.50-706.50Q1278-708 1301-709M1129-162L1279-350Q1279-350 1281-343.50Q1283-337 1285-330.50Q1287-324 1287-324L1201-217Q1159-164 1151.50-120.50Q1144-77 1166-50.50Q1188-24 1233-20L1233 0Q1219-1 1195-1.50Q1171-2 1144.50-2.50Q1118-3 1095-3Q1072-3 1060-3Q1029-3 1004.50-2.50Q980-2 963 0L963-20Q1001-36 1043-71.50Q1085-107 1129-162M1658-708L1658-688Q1624-675 1587.50-642.50Q1551-610 1523-575L1360-375Q1360-375 1356-387.50Q1352-400 1352-400L1448-518Q1487-563 1495.50-600.50Q1504-638 1486-661.50Q1468-685 1428-688L1428-708Q1447-707 1472-706.50Q1497-706 1521-705.50Q1545-705 1561-705Q1592-705 1617-706Q1642-707 1658-708"/></svg>
+    <span class="mx-preloader-rule"></span>
+  </div>
+</div>
+
+  <a class="skip" href="#main">К содержанию</a>
+  
+  <div class="wrap">
+    <div class="topbar">
+    <time datetime="2026-12-22"><span class="topbar-date-full">Вторник, 22 декабря 2026</span><span class="topbar-date-short">22 декабря 2026</span></time>
+    <span class="topbar-issue"><span class="topbar-issue-full">Выпуск № 010</span><span class="topbar-issue-short">№ 010</span></span>
+    <nav aria-label="Служебные ссылки">
+      <a href="archive.html">Архив</a>
+      <a href="feed.xml">RSS</a>
+      <a href="https://t.me/comsep" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </nav>
+  </div>
+    <header class="masthead">
+    <a class="brand" href="index.html" aria-label="MX Daily, на главную">
+      <span class="brand-mx">MX</span><span class="brand-daily">Daily</span>
+    </a>
+    <div class="masthead-meta">
+      <span>Личная газета об искусственном интеллекте, науке, математике и других интересных вещах</span>
+      <span class="dot">·</span><span>12 минут чтения</span>
+    </div>
+  </header>
+    <main id="main">
+      
+    <aside class="editor-note">
+    <span class="editor-note-label">От редакции</span>
+    <p>В выпуске: Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 и впервые признала, что без защит Opus 5.6 соответствует порогу CB-2, а фильтры теперь ограничивают криптографию, теорию чисел и предобучение LLM; GPT-Ada заявлена участником двух препринтов по основаниям физики; GPT-6.2 Cyber открыли для избранных участников; кембриджский «третий палец» и пластичность схемы тела; независимая проверка Lean-экспортов доказательств по слабой форме гипотезы Берча и Свиннертон-Дайера; иск к Meta о раздаче 82 ТБ книг.</p>
+  </aside>
+    <nav class="inside" aria-label="В этом выпуске">
+    <span class="inside-label">В этом выпуске</span>
+    <a href="#lead"><b>01</b>Anthropic признала соответствие Opus 5.6 порогу CB-2 и выпустила модели с фильтрами</a><a href="#second"><b>02</b>OpenAI заявила об участии GPT-Ada в двух работах по основаниям физики: модель ускоряющегося расширения Вселенной и решеточная формулировка Стандартной модели</a><a href="#notes-title"><b>03</b>Коротко: информационная безопасность, медицина, математика, книги</a>
+  </nav>
+    <article class="lead" id="lead">
+    <div class="kicker-row">
+      <p class="kicker">ИИ<span class="kicker-sep">/</span>релиз и защитные пороги</p>
+      <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-22.html#lead" aria-label="Скопировать ссылку на материал"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+    </div>
+    <h1>Anthropic признала соответствие Opus 5.6 порогу CB-2 и выпустила модели с фильтрами</h1>
+    <p class="dek">Anthropic отложила запуск Opus 5.6, пока не усилила биозащиты: без них модель, по признанию компании, соответствует порогу CB-2. Одновременно фильтры ограничили большую часть работ по криптографии, теории чисел и квантовым алгоритмам, а запросы на предобучение языковых моделей уводятся на Opus 5.5.</p>
+    <figure class="lead-figure">
+    <img src="assets/img/biosafety-lab-usda.jpg" alt="Лаборант в защитном халате и перчатках работает с образцами в боксе биобезопасности" loading="lazy">
+    <figcaption>Иллюстративное фото: работа с биологическими образцами в боксе биобезопасности. К Anthropic не относится. Фото: USDA, общественное достояние</figcaption>
+  </figure>
+    <div class="lead-body">
+      <p>Anthropic 21 декабря 2026 года выпустила Claude Opus 5.6 и Claude Sonnet 5.6 по прежним ценам: 4 доллара за миллион входных токенов и 20 долларов за миллион выходных токенов, как у Opus 5.5. Ключевое в анонсе — не место в рейтингах, а признание: без защит Opus 5.6 соответствует порогу CB-2. Компания сообщает, что запуск Opus 5.6 откладывали, пока не усилили биозащиты, и что оба выпуска вышли вместе с обновленным набором фильтров, включая ограничения на исследования в нескольких научных областях. Цифры бенчмарков в анонсе — данные компании-разработчика, независимого подтверждения нет.</p>
+<p>Порог CB-2 Anthropic описывает как уровень, на котором модель без ограничений может заметно ускорить работу над новым био- или химическим оружием. Sonnet 5.6, по заявлению компании, этот порог не проходит, но тоже получил блоки. Защиты устроены как перенаправление запросов: биологические запросы к Opus 5.6 уходят на Opus 5, запросы к Sonnet 5.6 — на Sonnet 5.5, то есть на модели предыдущего поколения. Верхняя оценка доли сессий, где срабатывают защиты по био- и кибербезопасности, у Anthropic составляет 0,5%; это оценка самой компании, независимого измерения не приводится.</p>
+<p>Второй контур ограничений касается научных тем. Фильтры блокируют большую часть работ по криптографии, теории чисел, сложности вычислений, квантовым алгоритмам и часть алгебраической геометрии. У Opus 5.6 есть отдельный фильтр на предобучение языковых моделей — данные, архитектуры, оптимизаторы и масштабирование (scaling): такие запросы уводятся на Opus 5.5. Для математиков и криптографов ограничение касается рабочего инструмента: перечисленные области нужны и в проверке доказательств, и в оценке стойкости криптосхем. Часть исследовательских запросов теперь будет получать отказ или перенаправление на более старую модель. Пока неясно, как фильтры отразятся на тех, кто применяет Claude в защитной аналитике: формально отказ касается тематики запроса, а не профессии пользователя.</p>
+<p>По данным Anthropic, 65 баллов у Opus 5.6 в индексе AA Intelligence Index v5.1 против 61 у GPT-6.3 Astra и 59 у Gemini 4 Neon. Оценку моделей проводили внешние группы — Институт безопасности ИИ Великобритании (UK AI Security Institute), 10a Labs, Frontier Design Group и METR — но системную карту (system card — документ с описанием оценок модели и ее защит) они не рецензировали. То есть сторонние тестировщики проверяли модель, а не выводы о CB-2 и не обоснование фильтров: и то и другое остается заявлением компании о своей же модели.</p>
+<p>Для лабораторий и команд безопасности меняется привычная шкала оценки модели. Пороги возможностей, которые раньше обсуждали как гипотетические, теперь компания относит к флагманской публичной модели, а фильтры отсекают целые направления исследований. Доступ к Opus 5.6 остается, но круг задач, о которых модель готова говорить подробно, сужается. Тем, кто использует Claude в научной работе, теперь придется учитывать, попадает ли задача под фильтр.</p>
+    </div>
+    <aside class="pullquote">«We have now determined that, without safeguards, Opus 5.6 meets this threshold». — Anthropic, анонс выпуска</aside>
+    <div class="sources">
+    <span class="sources-label">Источники</span>
+    <ul><li><a href="https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Anthropic, Claude Opus 5.6 and Sonnet 5.6, 21.12.2026</a></li><li><a href="https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card" target="_blank" rel="noopener noreferrer">Anthropic, Claude Opus 5.6 and Sonnet 5.6 system card</a></li></ul>
+  </div>
+  </article>
+    <article class="feature" id="second">
+    <div class="feature-media"><figure class="feature-figure">
+    <img src="assets/img/calabi-yau-manifold.jpg" alt="Цветная проекция многомерного многообразия Калаби — Яу на белом фоне" loading="lazy">
+    <figcaption>Проекция многообразия Калаби — Яу: иллюстрация дополнительных измерений M-теории, не из препринта. Andrew J. Hanson, CC BY-SA 4.0</figcaption>
+  </figure></div>
+    <div class="feature-copy">
+      <div class="kicker-row">
+        <p class="kicker">Наука<span class="kicker-sep">/</span>ИИ в теоретической физике</p>
+        <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-22.html#second" aria-label="Скопировать ссылку на материал"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+      </div>
+      <h2>OpenAI заявила об участии GPT-Ada в двух работах по основаниям физики: модель ускоряющегося расширения Вселенной и решеточная формулировка Стандартной модели</h2>
+      <p class="dek">OpenAI сообщила о двух препринтах по основаниям физики, в подготовке которых участвовала модель GPT-Ada из программы Voyager. Препринты не рецензированы, независимой проверки результатов и вклада модели нет.</p>
+      <div class="feature-body"><p>OpenAI 21 декабря 2026 года рассказала в сообщении о двух работах по основаниям физики, в которых участвовала GPT-Ada — модель из исследовательской программы Voyager. Первый препринт — De Luca, Silverstein и Torroba (arXiv:2612.30255, подан 18 декабря): явная модель ускоряющегося расширения Вселенной, то есть пространство де Ситтера (de Sitter), в M-теории. В аннотации на arXiv авторы прямо пишут, что конструкция получена с помощью передовой модели OpenAI. Участие большой языковой модели заявлено здесь не в заметке о бенчмарке, а в работе по теоретической физике, где результат формулируется как явная конструкция.</p>
+<p>В этой работе эффект Казимира и магнитная энергия E8-стены конкурируют с остатком энергий, и в итоге находится метастабильный минимум с положительной космологической постоянной. Положительная космологическая постоянная — то, что в уравнениях отвечает за ускоренное расширение; в конструкциях M-теории такие вакуумы получить трудно, и авторы предъявляют явную модель с нужным знаком. Ценность результата зависит от того, выдержит ли конструкция проверку: без независимого разбора ее устойчивость оценить нельзя.</p>
+<p>Второй препринт — работа Nathaniel Craig о гамильтоновой формулировке киральных калибровочных теорий на решетке: пространство остается на решетке, а время становится непрерывным. По сообщению OpenAI, GPT-Ada доказала принципиальную возможность исключить нежелательных правых партнеров (right-handed partners) при низких энергиях. В таком виде решеточная теория сохраняет преимущества численных методов и калибровочную структуру непрерывного времени.</p>
+<p>Статус у обеих работ одинаковый: это препринты, рецензирования не было. Роль GPT-Ada описана только в сообщении OpenAI: отдельной оценки того, какие шаги предложила модель, а какие проверили авторы, не приводится. До рецензирования заявление об участии модели в выводе остается заявкой, а не установленным фактом.</p>
+<p>Вопрос о роли модели здесь не только технический. Передовая модель заявлена участником результатов по основаниям физики — от ускоряющегося расширения до решеточной версии Стандартной модели — и от этого зависит, как сообщество будет относиться к таким работам: как к расчетной помощи или как к соавторству. Пока оснований для второго не больше, чем для первого, и вопрос пока открыт.</p></div>
+      
+      <div class="sources">
+    <span class="sources-label">Источники</span>
+    <ul><li><a href="https://openai.com/index/gpt-ada-physics/" target="_blank" rel="noopener noreferrer">OpenAI, GPT-Ada helps physicists, 21.12.2026</a></li><li><a href="https://arxiv.org/abs/2612.30255" target="_blank" rel="noopener noreferrer">De Luca, Silverstein, Torroba, arXiv:2612.30255</a></li></ul>
+  </div>
+    </div>
+  </article>
+    <section class="notes" aria-labelledby="notes-title">
+    <div class="section-head">
+      <h2 id="notes-title">Коротко</h2>
+      <span>4 заметок</span>
+    </div>
+    <div class="notes-grid">
+      <article class="note" id="note-1">
+        <div class="kicker-row">
+          <p class="kicker">Информационная безопасность</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-22.html#note-1" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>GPT-6.2 Cyber ищет эксплойты в бинарниках без исходного кода и проверяет свои исправления</h3>
+        
+        <p>OpenAI 21 декабря открыла GPT-6.2 Cyber для отобранных участников программы Daybreak Red, включая доступ через Amazon Bedrock. Модель решает наступательные задачи в кибербезопасности: ищет эксплойты, вносит исправления в бинарники и прошивки без исходного кода и проверяет собственные правки. Участники Daybreak Red дополнительно получили GPT-6.3 Astra с меньшим числом отказов в киберзадачах. Все цифры, которые приводит компания, — ее собственные оценки, независимого аудита нет.</p>
+<p>На ExploitBench Plus модель добивалась исполнения кода в Chrome в 82,7% случаев против 63,5% у Gemini Titanium и 36,5% у Mythos 5.2 (данные OpenAI). На ExploitGym при максимальном усилии результат 78,3%, а с включенными ASLR (рандомизация адресного пространства) и стековыми канарейками (stack canaries) — 75,4%: падение на 2,9 процентного пункта, тогда как у GPT-6 Cyber — на 13,7 п.п. На RemoteExploitBench GPT-6.2 Cyber выполнила 100% задач, а GPT-6.3 Astra — 0% при максимальном усилии. Модель не выкладывается в открытую продажу: бинарные патчи и прошивки без символов превращают публикацию обновлений в источник готовых эксплойтов.</p>
+        <a class="source-link" href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener noreferrer">OpenAI, Introducing GPT-6.2 Cyber, 21.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-2">
+        <div class="kicker-row">
+          <p class="kicker">Медицина</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-22.html#note-2" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Мозг включает роботизированный «третий палец» в схему тела за неделю</h3>
+        
+        <p>Статья вышла 21 декабря в Nature Communications; первый автор — Lucy Dowdall, руководитель — Tamar Makin (Кембриджский университет). «Третий палец» — 3D-печатное устройство Dani Clode, управляемое датчиками давления, закрепленными под большими пальцами ног; собственных сенсоров касания у него нет. В исследовании участвовали более 100 человек. Участники вслепую различали материалы и текстуры почти сразу после начала ношения — за счет сигналов кожи от контакта с прибором.</p>
+<p>Через 7 дней тренировок функциональная МРТ (фМРТ) показала сближение представлений прибора и биологических пальцев в соматосенсорной коре (участок коры, отвечающий за осязание). Контрольная группа ту же неделю училась играть на фортепиано, чтобы исключить эффект интенсивной практики рук и отделить его от появления нового органа в схеме тела. То есть прибор не ощущает поверхность сам: сигнал о контакте с ним приходит только через кожу. По выводу авторов, схема тела пластична настолько, что включает внешнее устройство без собственных датчиков, опираясь на уже существующие каналы чувствительности. Для протезирования и нейроинтерфейсов это указывает на направление, в котором дополнительная сенсорика может не понадобиться вовсе.</p>
+        <a class="source-link" href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds" target="_blank" rel="noopener noreferrer">University of Cambridge, Brain adapts to robotic ‘Third Thumb’, 21.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-3">
+        <div class="kicker-row">
+          <p class="kicker">Математика</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-22.html#note-3" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Независимая проверка Lean подтвердила экспорты доказательств OpenAI по слабой форме гипотезы Берча и Свиннертон-Дайера</h3>
+        
+        <p>Эндрю Сазерленд (MIT) 20 декабря обновил страницу с результатами независимой проверки Lean-экспортов доказательств OpenAI по слабой форме гипотезы Берча и Свиннертон-Дайера и смежным утверждениям. Проверены шесть утверждений, среди которых слабая форма гипотезы Берча и Свиннертон-Дайера над Q (полем рациональных чисел), конечность групп Тейта — Шафаревича, гипотеза Берча и Свиннертон-Дайера для функциональных полей, гипотеза Тейта и гипотеза Римана для эллиптических кривых. Каждое утверждение проверялось на отдельной машине AWS: 8 проверок из 8, включая компаратор и четыре независимых ядра Lean; все успешны. Итог — 48 из 48 проверок; объем — 2 937 788 строк Lean в 19 775 модулях поверх библиотеки Mathlib. Разрешены только аксиомы propext, Classical.choice и Quot.sound.</p>
+<p>Проверка касается формальной части: она подтверждает, что Lean-экспорт (файл с доказательствами для проверяющей системы Lean) принимается несколькими независимыми ядрами и не опирается на дополнительные аксиомы. Сильная форма гипотезы Берча и Свиннертон-Дайера с ведущим коэффициентом не доказана, а для премии Клэя нужны рецензируемая публикация и два года проверки сообществом. Для машинной математики это отдельный сюжет: доказательство, полученное с помощью модели OpenAI, прошло независимую мультиядерную проверку экспортов. Уровень доверия здесь определяется воспроизводимостью проверки, а не заявлением авторов.</p>
+        <a class="source-link" href="https://math.mit.edu/~drew/openai-bsd" target="_blank" rel="noopener noreferrer">Andrew Sutherland (MIT), Lean exports of OpenAI’s proofs of weak BSD, 20.12.2026, 22:42 UTC<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-4">
+        <div class="kicker-row">
+          <p class="kicker">Книги</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-22.html#note-4" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Истцы обвиняют Meta в раздаче 82 ТБ пиратских книг</h3>
+        <figure class="note-figure">
+    <img src="assets/img/library-books-cc0.jpg" alt="Волнообразные стеллажи с книгами в библиотеке Биньхай в Тяньцзине" loading="lazy">
+    <figcaption>Стеллажи библиотеки Биньхай (Тяньцзинь): иллюстративное изображение, к изданиям в деле не относится. Muzzleflash, CC0</figcaption>
+  </figure>
+        <p>Истцы по делу о пиратских книгах 21 декабря потребовали вынести судебное решение в упрощенном порядке (summary judgment), утверждая, что Meta раздавала через торренты около 82 ТБ файлов из теневых библиотек (нелегальных архивов книг). О ходатайстве сообщили TechSpot и TorrentFreak; по версии истцов, Meta откликнулась на призыв Anna's Archive раздавать файлы. В ранее обнародованных материалах дела фигурируют 81,7 ТБ — в заголовках публикаций округлили до 82 ТБ. По оценке Ed Newton-Rex, доступ к Anna's Archive для ИИ-компаний стоил около 200 тыс. долларов с компании, и таких компаний было около 30. Anna's Archive на прошлой неделе перестала работать.</p>
+<p>Ключевое в споре — предмет иска. Суд ранее признал обучение ИИ Meta на книгах добросовестным использованием (fair use); иск касается скачивания и раздачи самих файлов, то есть способа получения данных. Ходатайство пока не рассмотрено: заявления истцов остаются обвинениями, а не установленным фактом. Для рынка лицензирования данных вопрос в том, будет ли способ получения корпуса стоить компании дороже, чем сам корпус: если суд согласится с истцами, претензии выйдут за рамки добросовестного использования и затронут практику сбора книг для обучения.</p>
+        <a class="source-link" href="https://www.techspot.com/news/115056-meta-accused-torrenting-82tb-pirated-books-what-call.html" target="_blank" rel="noopener noreferrer">TechSpot (Daniel Sims), Meta accused of torrenting 82TB of pirated books, 21.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article>
+    </div>
+  </section>
+    <nav class="issue-nav" aria-label="Навигация по выпускам">
+    <div><a href="2026-12-21.html">← Выпуск № 009</a></div>
+    <a class="issue-nav-archive" href="archive.html">Все выпуски</a>
+    <div class="issue-nav-right"><span></span></div>
+  </nav>
+    </main>
+    <footer class="colophon">
+    <div class="colophon-mark">MX Daily</div>
+    <div class="colophon-text">
+      <p>Ежедневная личная газета. Выходит в 08:15 по Москве. Архив и постоянные ссылки — в <a href="archive.html">архиве</a>.</p>
+      <p>Работа и жизнь примерно поровну. Без крипты, политики, спорта, биржевой рутины и обзоров железа. Информационная безопасность — в связке с ИИ. Факты отделены от выводов, ссылки ведут к оригиналам.</p>
+    </div>
+    <div class="colophon-end">© 2026 MX Daily</div>
+  </footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>
