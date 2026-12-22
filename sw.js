@@ -1,4 +1,4 @@
-const CACHE_NAME = "mx-daily-2db386edc5";
+const CACHE_NAME = "mx-daily-9673fc69b1";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -12,7 +12,7 @@ const PRECACHE_URLS = [
   "./assets/icon-192.png",
   "./assets/icon-512.png",
   "./assets/icon-maskable-512.png",
-  "./assets/img/biosafety-lab-usda.jpg",
+  "./assets/img/csiro-gpu-cluster.jpg",
   "./assets/img/calabi-yau-manifold.jpg",
   "./assets/img/library-books-cc0.jpg"
 ];
