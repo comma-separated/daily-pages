@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic отчиталась о первых итогах OSS Scanner: 594 проекта и 85 тыс. отчетов — MX Daily, выпуск № 011</title>
+  <meta name="description" content="Первые два месяца бесплатного сканирования открытого кода моделями Claude: компания раскрыла охват, сроки исправлений и бюджет, но независимого аудита методики пока нет.">
+  <link rel="canonical" href="https://daily.mxmv.ru/2026-12-23.html">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daily.mxmv.ru/2026-12-23.html">
+  <meta property="og:title" content="Anthropic отчиталась о первых итогах OSS Scanner: 594 проекта и 85 тыс. отчетов — MX Daily, выпуск № 011">
+  <meta property="og:description" content="Первые два месяца бесплатного сканирования открытого кода моделями Claude: компания раскрыла охват, сроки исправлений и бюджет, но независимого аудита методики пока нет.">
+  <meta property="og:image" content="https://daily.mxmv.ru/assets/img/code-monitor-cc0.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2026-12-23T05:15:00.000Z">
+  <meta name="theme-color" content="#f3efe4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=d1a837120b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="MX Daily">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-640x1136.png" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1136x640.png" media="(device-width: 568px) and (device-height: 320px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1334x750.png" media="(device-width: 667px) and (device-height: 375px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2208x1242.png" media="(device-width: 736px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2436x1125.png" media="(device-width: 812px) and (device-height: 375px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1792x828.png" media="(device-width: 896px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2688x1242.png" media="(device-width: 896px) and (device-height: 414px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2532x1170.png" media="(device-width: 844px) and (device-height: 390px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2778x1284.png" media="(device-width: 926px) and (device-height: 428px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2556x1179.png" media="(device-width: 852px) and (device-height: 393px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2796x1290.png" media="(device-width: 932px) and (device-height: 430px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2622x1206.png" media="(device-width: 874px) and (device-height: 402px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2868x1320.png" media="(device-width: 956px) and (device-height: 440px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1488x2266.png" media="(device-width: 744px) and (device-height: 1133px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2266x1488.png" media="(device-width: 1133px) and (device-height: 744px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2048x1536.png" media="(device-width: 1024px) and (device-height: 768px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2160x1620.png" media="(device-width: 1080px) and (device-height: 810px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2360x1640.png" media="(device-width: 1180px) and (device-height: 820px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1668x2224.png" media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2224x1668.png" media="(device-width: 1112px) and (device-height: 834px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2388x1668.png" media="(device-width: 1194px) and (device-height: 834px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2732x2048.png" media="(device-width: 1366px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2064x2752.png" media="(device-width: 1032px) and (device-height: 1376px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/pwa/splash-2752x2064.png" media="(device-width: 1376px) and (device-height: 1032px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+  <script src="assets/app.js?v=a7f0120b9e" defer></script>
+  <style>
+.mx-preloader{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:#f3efe4;opacity:1;transition:opacity .32s ease}
+html.mx-launch .mx-preloader{display:flex}
+.mx-preloader.is-out{opacity:0;pointer-events:none}
+.mx-preloader-inner{display:flex;flex-direction:column;align-items:center;gap:18px}
+.mx-preloader-mark{display:block;width:clamp(76px,22vw,92px);height:auto;animation:mx-pre-in .42s cubic-bezier(.2,.7,.2,1) both}
+.mx-preloader-rule{display:block;width:34px;height:2px;background:#8e2f22;transform-origin:center;animation:mx-pre-rule .45s .12s cubic-bezier(.2,.7,.2,1) both}
+@keyframes mx-pre-in{from{opacity:0;transform:translateY(6px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes mx-pre-rule{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.mx-preloader{transition:none}.mx-preloader-mark,.mx-preloader-rule{animation:none}}
+@media print{.mx-preloader{display:none!important}}
+</style>
+<script>
+(function () {
+  try {
+    var root = document.documentElement;
+    var key = "mx-daily-launch";
+    var standalone =
+      window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+    if (!standalone || sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+    root.classList.add("mx-launch");
+    var started = Date.now();
+    var done = false;
+    function hide() {
+      if (done) return;
+      done = true;
+      var wait = Math.max(0, 450 - (Date.now() - started));
+      setTimeout(function () {
+        var el = document.getElementById("mx-preloader");
+        if (el) el.classList.add("is-out");
+        setTimeout(function () {
+          root.classList.remove("mx-launch");
+          if (el) el.remove();
+        }, 340);
+      }, wait);
+    }
+    if (document.readyState === "complete") hide();
+    else window.addEventListener("load", hide);
+    setTimeout(hide, 1500);
+  } catch (error) {}
+})();
+</script>
+  <style>
+@media print {
+  @page {
+    @top-left { content: "MX Daily"; }
+    @top-center { content: "среда, 23 декабря 2026"; }
+    @top-right { content: "Выпуск № 011 (стр. " counter(page) "/" counter(pages) ")"; }
+  }
+  @page :first {
+    @top-left { content: none; }
+    @top-center { content: none; }
+    @top-right { content: none; }
+  }
+}
+</style>
+</head>
+<body>
+  <div class="mx-preloader" id="mx-preloader" aria-hidden="true">
+  <div class="mx-preloader-inner">
+    <svg class="mx-preloader-mark" viewBox="0 0 64 64" focusable="false" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#191714"/><path fill="#f3efe4" transform="translate(8.18 41.65) scale(0.02724)" d="M937-708L937-688Q907-687 891.50-680.50Q876-674 871-656.50Q866-639 866-602L866-106Q866-70 871.50-52Q877-34 892-28Q907-22 937-20L937 0Q906-2 858-2.50Q810-3 760-3Q706-3 658.50-2.50Q611-2 582 0L582-20Q616-22 633.50-28Q651-34 657-52Q663-70 663-106L663-641L673-643L422-1L406-1L124-643L124-196Q124-129 129.50-93.50Q135-58 156.50-42.50Q178-27 225-20L225 0Q205-2 173-2.50Q141-3 113-3Q91-3 68-2.50Q45-2 30 0L30-20Q61-27 76-41.50Q91-56 96-88Q101-120 101-176L101-602Q101-639 96.50-656.50Q91-674 75.50-680.50Q60-687 30-688L30-708Q45-707 68-706Q91-705 113-705Q171-705 224-706Q277-707 320-708L518-262L488-229L673-705Q693-705 716-705Q739-705 760-705Q810-705 858-706Q906-707 937-708M1301-709L1301-688Q1259-688 1245.50-681Q1232-674 1246-654L1657-71Q1677-43 1688.50-33Q1700-23 1719-21L1719 0Q1694-1 1646-2.50Q1598-4 1548-4Q1499-4 1449-2.50Q1399-1 1374 0L1374-21Q1416-21 1429.50-28Q1443-35 1429-55L1021-638Q1001-667 990-677Q979-687 959-688L959-709Q985-708 1036.50-706.50Q1088-705 1140-705Q1187-705 1232.50-706.50Q1278-708 1301-709M1129-162L1279-350Q1279-350 1281-343.50Q1283-337 1285-330.50Q1287-324 1287-324L1201-217Q1159-164 1151.50-120.50Q1144-77 1166-50.50Q1188-24 1233-20L1233 0Q1219-1 1195-1.50Q1171-2 1144.50-2.50Q1118-3 1095-3Q1072-3 1060-3Q1029-3 1004.50-2.50Q980-2 963 0L963-20Q1001-36 1043-71.50Q1085-107 1129-162M1658-708L1658-688Q1624-675 1587.50-642.50Q1551-610 1523-575L1360-375Q1360-375 1356-387.50Q1352-400 1352-400L1448-518Q1487-563 1495.50-600.50Q1504-638 1486-661.50Q1468-685 1428-688L1428-708Q1447-707 1472-706.50Q1497-706 1521-705.50Q1545-705 1561-705Q1592-705 1617-706Q1642-707 1658-708"/></svg>
+    <span class="mx-preloader-rule"></span>
+  </div>
+</div>
+
+  <a class="skip" href="#main">К содержанию</a>
+  
+  <div class="wrap">
+    <div class="topbar">
+    <time datetime="2026-12-23"><span class="topbar-date-full">Среда, 23 декабря 2026</span><span class="topbar-date-short">23 декабря 2026</span></time>
+    <span class="topbar-issue"><span class="topbar-issue-full">Выпуск № 011</span><span class="topbar-issue-short">№ 011</span></span>
+    <nav aria-label="Служебные ссылки">
+      <a href="archive.html">Архив</a>
+      <a href="feed.xml">RSS</a>
+      <a href="https://t.me/comsep" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </nav>
+  </div>
+    <header class="masthead">
+    <a class="brand" href="index.html" aria-label="MX Daily, на главную">
+      <span class="brand-mx">MX</span><span class="brand-daily">Daily</span>
+    </a>
+    <div class="masthead-meta">
+      <span>Личная газета об искусственном интеллекте, науке, математике и других интересных вещах</span>
+      <span class="dot">·</span><span>12 минут чтения</span>
+    </div>
+  </header>
+    <main id="main">
+      
+    <aside class="editor-note">
+    <span class="editor-note-label">От редакции</span>
+    <p>Одиннадцатый выпуск. Anthropic опубликовала первые итоги OSS Scanner — бесплатного сканера уязвимостей в открытом коде на базе Claude: к середине декабря в сервисе 594 проекта и 85 тыс. отчетов, а мейнтейнеры закрыли четверть находок. Это первое измерение того, как автономный аудит встраивается в поддержку зависимостей; цифры вендорские, но они задают планку для ИИ-поиска уязвимостей.</p>
+  </aside>
+    <nav class="inside" aria-label="В этом выпуске">
+    <span class="inside-label">В этом выпуске</span>
+    <a href="#lead"><b>01</b>Anthropic отчиталась о первых итогах OSS Scanner: 594 проекта и 85 тыс. отчетов</a><a href="#second"><b>02</b>Starship Flight 16: SpaceX впервые поймала обе ступени орбитальной ракеты</a><a href="#notes-title"><b>03</b>Коротко: ИИ, инфраструктура, наука, биология</a>
+  </nav>
+    <article class="lead" id="lead">
+    <div class="kicker-row">
+      <p class="kicker">Информационная безопасность<span class="kicker-sep">/</span>ИБ · открытый код</p>
+      <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-23.html#lead" aria-label="Скопировать ссылку на материал"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+    </div>
+    <h1>Anthropic отчиталась о первых итогах OSS Scanner: 594 проекта и 85 тыс. отчетов</h1>
+    <p class="dek">Первые два месяца бесплатного сканирования открытого кода моделями Claude: компания раскрыла охват, сроки исправлений и бюджет, но независимого аудита методики пока нет.</p>
+    <figure class="lead-figure">
+    <img src="assets/img/code-monitor-cc0.jpg" alt="Исходный код на экране монитора" loading="lazy">
+    <figcaption>Иллюстративное фото: OSS Scanner ищет уязвимости в коде открытых проектов и предлагает патчи. Markus Spiske, CC0</figcaption>
+  </figure>
+    <div class="lead-body">
+      <p>Anthropic 22 декабря 2026 года опубликовала первые итоги OSS Scanner — бесплатного сервиса, который ищет уязвимости в коде критичных открытых проектов с помощью моделей Claude. Сервис запущен 8 октября: проекты подключаются добровольно, а отчеты приходят мейнтейнерам без ручной проверки со стороны Anthropic. К 15 декабря в сервисе участвовали 594 проекта, а модели отправили 85 077 отчетов. Добровольное подключение сужает картину: в статистику попали те проекты, чьи мейнтейнеры сами разрешили сканирование, и охват критичных зависимостей в целом эти числа не описывают. Все приведенные цифры — данные компании о собственном сервисе; внешней проверки методики не опубликовано.</p>
+<p>Разбор тоже посчитан: мейнтейнеры закрыли 21 337 находок, то есть 25% всех отчетов. В подмножестве высокой и критической важности закрыто 4 378 из 12 253 (36%). Медианное время до исправления — 6,6 дня, для находок высокой и критической важности — 4,7 дня. Метрика требует оговорки: закрытый отчет не равнозначен исправленному коду, часть находок может быть отклонена как неактуальная, а доля отклоненных находок в этих 25% не указана. Тем не менее медиана в пределах недели показывает, что поток отчетов не превратился в очередь, которую мейнтейнеры игнорируют. Находки высокой важности при этом разбирают быстрее общего потока.</p>
+<p>Качество находок компания оценивает двумя способами. Внешние эксперты признали 99 из 100 находок высокой и критической важности соответствующими критериям CVD (coordinated vulnerability disclosure, скоординированное раскрытие уязвимостей), для средней важности доля 94%, для низкой — 76%. Одновременно растет число находок от версии к версии: на одних и тех же кодовых базах октябрьская версия нашла 369 находок, ноябрьская — 584, декабрьская — 734. Сравнение на одних и тех же базах важно: рост нельзя списать на приток новых проектов — сканер находит больше в том же коде. Обратная сторона: больше отчетов на один и тот же проект означает больше работы для мейнтейнеров, а без фильтрации по важности такой поток трудно разобрать.</p>
+<p>Патчи предлагаются вместе с отчетом: у 71 199 отчетов (84%) был хотя бы один проверенный агентом патч. Из предложенных исправлений 17% влиты без правок, 49% — с небольшими изменениями. Медианы по срокам для этих категорий отдельно не раскрыты, поэтому по двум долям можно судить о качестве предложенных исправлений, но не о том, как быстро они попадают в релизы. За время работы в сервис добавили отправку отчетов через GitHub Security Advisories, оповещения о рисках в зависимостях, порог минимальной важности и правила отчетов. Эти дополнения меняют режим работы: вместо одного потока писем мейнтейнер получает находки в привычных каналах и может настроить, о чем ему сообщать.</p>
+<p>Экономика сервиса раскрыта отдельно: расходы на API Anthropic оценивает в 8,7 млн долларов, в среднем 79 долларов за отчет и 550 долларов за находку высокой или критической важности. Отсюда видно, на какой объем нагрузки рассчитана модель финансирования: для мейнтейнеров сервис бесплатен, а при расширении программы издержки целиком остаются на Anthropic. Для команд безопасности это ориентир по цене автоматического аудита: такая цена находки отражает расходы на прогон модели, без учета времени человека на разбор. Отдельный вопрос — выдержит ли модель финансирования рост программы на порядок.</p>
+<p>Для мейнтейнеров практический вопрос — не о точности сканера, а о пропускной способности разбора. Бесплатный поток отчетов снижает порог обнаружения, но решение о правке и слиянии остается за человеком, и именно на это указывают медианные сроки. Для ИБ-команд пример OSS Scanner задает ожидание: автоматический аудит становится частью поддержки зависимостей, а не отдельным проектом. Как отдельные отчеты выглядят на фоне ручного аудита, компания не показывает; сравнение с альтернативами читателю придется делать самому.</p>
+    </div>
+    <aside class="pullquote">«Across roughly 120 reports, I did not find a single hallucinated vulnerability» («Примерно на 120 отчетах я не встретил ни одной выдуманной уязвимости»). — Улисес Гаскон, из технического комитета Express и Lodash</aside>
+    <div class="sources">
+    <span class="sources-label">Источники</span>
+    <ul><li><a href="https://www.anthropic.com/research/oss-scanner-dec-2026" target="_blank" rel="noopener noreferrer">Anthropic, OSS Scanner: Early results and updates, 22.12.2026</a></li><li><a href="https://red.anthropic.com/oss-scanner" target="_blank" rel="noopener noreferrer">Anthropic, OSS Scanner — документация сервиса</a></li></ul>
+  </div>
+  </article>
+    <article class="feature" id="second">
+    <div class="feature-media"><figure class="feature-figure">
+    <img src="assets/img/starship-booster-catch.jpg" alt="Super Heavy в «ножницах» башни Mechazilla" loading="lazy">
+    <figcaption>Иллюстрация: ускоритель Super Heavy ловят манипуляторы башни на Flight 5 (2024); 22 декабря 2026 так же поймали и корабль. Bech, Prospectprospekt, Steve Jurvetson / Wikimedia Commons, CC BY 2.0</figcaption>
+  </figure></div>
+    <div class="feature-copy">
+      <div class="kicker-row">
+        <p class="kicker">Космос<span class="kicker-sep">/</span>Космос · многоразовость</p>
+        <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-23.html#second" aria-label="Скопировать ссылку на материал"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+      </div>
+      <h2>Starship Flight 16: SpaceX впервые поймала обе ступени орбитальной ракеты</h2>
+      <p class="dek">Корабль Ship 43 сел в «ножницы» башни на следующий день после старта, ускоритель Super Heavy поймали в день запуска. Межполетный интервал и стоимость подготовки ступеней компания не раскрыла.</p>
+      <div class="feature-body"><p>SpaceX 22 декабря 2026 года поймала корабль Ship 43 манипуляторами башни Starbase после полета длительностью 22,5 часа. Старт Flight 16 состоялся 21 декабря в Техасе, ускоритель Super Heavy поймали примерно через 6,5 минуты после отрыва от земли. Корабль выполнил деорбитальный импульс и сел в «ножницы» башни 22 декабря около 19:45 GMT. Раньше компания возвращала ускоритель, но корабль на башню не сажала: впервые орбитальная ракета восстановлена целиком.</p>
+<p>Полет был не только демонстрацией посадки. Ship 43 развернул 24 спутника Starlink V3, три из них оснащены камерами для осмотра теплозащиты корабля. Из почти 19 000 теплозащитных плиток после входа в атмосферу потеряно две, сообщила SpaceX. Теплозащита — узкое место многоразового корабля: даже несколько утраченных плиток требуют осмотра перед следующим запуском, а камеры на развернутых спутниках позволяют осмотреть поверхность снаружи. Здесь потерь оказалось мало, и компания приводит это как аргумент в пользу быстрого возврата корабля в строй.</p>
+<p>Полет занял больше десятка витков с чередованием солнечных и теневых участков. Для корабля это проверка не только теплозащиты: на таком интервале сказываются термоциклирование конструкции, работа батарей на теневой стороне и сохранение работоспособности систем до деорбитального импульса. Детали циклограммы SpaceX не раскрывает: из официальных сообщений известны длительность полета, число развернутых спутников и потери плиток, а характер нагрузок на конструкцию остается неизвестным. Посадка после долгого полета — более сильное утверждение о готовности корабля, чем телеметрия короткой миссии.</p>
+<p>Маск заявил, что обе ступени в хорошем состоянии и будут запущены повторно. Это оценка, а не результат независимой проверки: состояние двигателей, баков и теплозащиты после входа пока описано только общими формулировками. Публичного перечня дефектов и объема ремонта нет, поэтому фразу о хорошем состоянии стоит понимать как оценку. Первый повторный полет и объем работ между полетами станут проверкой тезиса о полной многоразовости. Пока до нее далеко: поймать ступень и снова подготовить ее к старту — задачи разной сложности, и вторая обычно дороже.</p>
+<p>Стоимость выведения грузов зависит от того, какую долю ракеты удается вернуть и с каким темпом. Возврат ускорителя уже стал штатной операцией, а возврат корабля с орбиты позволяет не строить новый корабль на каждый полет. Отсюда интерес отрасли: если обе ступени летают повторно, меняется экономика орбитальных запусков, а не только расчетная цена за килограмм. Пока это одна успешная посадка, но именно она снимает главное техническое возражение против быстрого повторного использования обеих ступеней — что корабль после орбиты нельзя вернуть на башню.</p>
+<p>Открытыми остаются межполетный интервал и стоимость обслуживания. SpaceX не раскрыла сроки подготовки пойманных ступеней к новому запуску, а без них разовую демонстрацию нельзя перевести в расписание. В отрасли на эти цифры смотрят не меньше, чем на саму посадку: многоразовость имеет смысл только при темпе выше, чем у расходуемой ракеты. Конкуренты ориентируются на достигнутое: полное восстановление орбитальной ракеты задает планку для многоразовых систем, включая те, что только проектируются. Пока сроки подготовки не названы, результат Flight 16 остается демонстрацией, пусть и ключевой.</p></div>
+      
+      <div class="sources">
+    <span class="sources-label">Источники</span>
+    <ul><li><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" target="_blank" rel="noopener noreferrer">Space.com, Starship Flight 16 live updates, 22.12.2026</a></li></ul>
+  </div>
+    </div>
+  </article>
+    <section class="notes" aria-labelledby="notes-title">
+    <div class="section-head">
+      <h2 id="notes-title">Коротко</h2>
+      <span>4 заметок</span>
+    </div>
+    <div class="notes-grid">
+      <article class="note" id="note-1">
+        <div class="kicker-row">
+          <p class="kicker">ИИ</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-23.html#note-1" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Mistral создала Discovery — команду открытых моделей для науки</h3>
+        
+        <p>Mistral AI 22 декабря представила Discovery — исследовательскую команду, которая займется открытыми моделями и инструментами для научных задач. В команде около десятка ученых, в 2027 году состав планируют расширять. Партнерами названы CNRS, INRIA, CERN, ASML, Samsung и Ecole Polytechnique. Компания делает ставку на воспроизводимость и на модели, которые работают на академическом оборудовании и на ноутбуке, а не только в дата-центре. Это ответ на вопрос, почему научный расчет на закрытом API уступает локальной модели с опубликованными весами. Большая часть утверждений о лидерстве — цифры самой Mistral: ни методик замеров, ни независимого сравнения в анонсе нет.</p>
+<p>Из конкретных проектов: с ASML сделан трансформер для полей давления и скорости (arXiv:2610.14687), с CERN подписано заявление о модели для описания столкновений на Большом адронном коллайдере. С Ecole Polytechnique вышли два препринта о нейросетях для свойств квантовых материалов (arXiv:2612.08449 и arXiv:2612.15105). Названные работы с arXiv — препринты, то есть рецензирование они еще не прошли, а заявление с CERN описывает намерение, а не готовый результат. В качестве аргумента компания приводит лидерство Mistral 5 Flash и Nano среди открытых моделей на наборах CritPt, RiemannBench, BrokenArXiv и MathArena, а также то, что модели в 7 раз меньше Kimi K3.1 по числу параметров. Еще одна цифра — четыре задачи Эрдеша, решенные Nano на студенческом ноутбуке менее чем за 3 доллара. Для исследователя здесь важно не лидерство само по себе, а обещание повторить прогон на своей машине.</p>
+        <a class="source-link" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer">Mistral AI, Mistral Discovery, 22.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-2">
+        <div class="kicker-row">
+          <p class="kicker">Инфраструктура</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-23.html#note-2" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>OpenRouter ввел Verified ZDR — независимый аудит нулевого хранения данных</h3>
+        
+        <p>OpenRouter 22 декабря ввел уровень Verified ZDR для провайдеров, которые проходят независимый аудит соблюдения нулевого хранения данных (zero data retention, ZDR) при обработке запросов. На старте он доступен для 127 моделей, а у каждого эндпоинта в каталоге видно, какие требования выполнены. Первым аудит прошел провайдер Modal. Аудиторов назначает сам OpenRouter, платы за листинг нет: площадка выступает и заказчиком проверки, и держателем статуса. Квалификация также открыта для крупных облаков и лабораторий, прошедших оценку безопасности Stripe: в анонсе названы Google Vertex, Amazon Bedrock и OpenAI.</p>
+<p>Аудит раз в квартал проверяет весь путь запроса: логи, кэши, аварийные дампы памяти, трассировки, резервные копии и конфигурацию облака провайдера. Статус подтверждается переаудитом каждые три месяца, а между проверками идут непрерывные контрольные тесты (canary) и проверки по отпечаткам (fingerprint), то есть провайдер проверяется не только по документам, но и по наблюдаемому поведению эндпоинта. Смысл в том, что договорное обещание не хранить данные само по себе не доказывает отсутствие копий в журналах и кэшах: обещание остается в договоре, а копии — в инфраструктуре. Для компаний, которые выбирают провайдера под требование ZDR, появляется проверяемый признак маршрута. Ограничения тоже видны: охват ограничен каталогом площадки.</p>
+        <a class="source-link" href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" rel="noopener noreferrer">OpenRouter, OpenRouter Introduces Verified ZDR, 22.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-3">
+        <div class="kicker-row">
+          <p class="kicker">Наука</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-23.html#note-3" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Nature Climate Change: к 2040 году ИИ может сдвинуть выбросы CO2 на +11% или −1,4%</h3>
+        
+        <p>В Nature Climate Change 16 декабря вышла оценка того, как искусственный интеллект может повлиять на мировые выбросы CO2 к 2040 году. Авторы — Hamish Beath, Shivika Mittal, Ajay Gambhir, John Bistline и соавторы — использовали экспертный опрос и интегрированную модель TIAM-Grantham. Результат — диапазон от +11% до −1,4% кумулятивных выбросов относительно сценария без ИИ. Ширина диапазона не случайна: сценарии различаются скоростью роста ИИ и политикой в отношении ИИ и климата, и именно эти два параметра сдвигают итог от заметного роста до небольшого сокращения.</p>
+<p>Прямой эффект — электричество для дата-центров; косвенные — добыча нефти и газа и рост потребления. Разброс сценариев оказывается больше эффекта самих дата-центров, а действующие климатические сценарии IPCC ИИ сейчас не учитывают. Для энергетических прогнозов это означает, что ИИ придется включать в базовые сценарии: и в худшем, и в лучшем случае сдвиг к 2040 году измеряется процентами мировых выбросов. Оговорка о методе: результат получен на одной интегрированной модели и экспертном опросе, то есть это оценка порядка величины и направлений, а не прогноз с доверительным интервалом. Практический вывод — проверять, заложен ли в любом прогнозе выбросов ИИ и с каким знаком.</p>
+        <a class="source-link" href="https://www.nature.com/articles/s41558-026-02793-9" target="_blank" rel="noopener noreferrer">Nature Climate Change, Artificial intelligence drives divergent emission futures, 16.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article><article class="note" id="note-4">
+        <div class="kicker-row">
+          <p class="kicker">Биология</p>
+          <a class="link-anchor" data-copy-link href="https://daily.mxmv.ru/2026-12-23.html#note-4" aria-label="Скопировать ссылку на заметку"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M6.2 9.8 9.8 6.2"/><path d="M7.3 4.3 8.6 3a2.7 2.7 0 0 1 3.8 3.8l-1.3 1.3"/><path d="M8.7 11.7 7.4 13a2.7 2.7 0 0 1-3.8-3.8l1.3-1.3"/></svg></a>
+        </div>
+        <h3>Nature: гипофиз первых челюстных рыб был парным и наружным</h3>
+        
+        <p>В Nature 16 декабря вышла статья «A paired superficial adenohypophysis is ancestral for jawed vertebrates»: авторы сравнили гипофизеальные полости древних челюстных рыб и современной химеры (Holocephali, цельноголовые). Вывод — у ранних челюстноротых гипофиз был парным и лежал на небной поверхности черепа снаружи, а не внутри, как у большинства современных позвоночных. Сравнение шло по костным полостям черепа: от ископаемых форм сохраняется их рельеф, поэтому вывод опирается на геометрию полостей и на единственного живого обладателя древней конструкции.</p>
+<p>Переход от парного наружного органа к внутреннему срединному происходил независимо несколько раз: это меняет учебную картину эволюции позвоночных, где гипофиз привычно считают внутренним органом, помещенным в полость черепа с самого начала. У химер небная доля срослась по средней линии, но структурно остается парной — отсюда вывод о древнем состоянии, а не о частном случае. Для понимания раннего развития лица и черепа у челюстных рыб результат важен тем, что объясняет расположение структур до их перемещения внутрь: парность гипофиза оказывается исходным признаком, а срединная железа — результатом нескольких независимых перестроек.</p>
+        <a class="source-link" href="https://www.nature.com/articles/s41586-026-11390-x" target="_blank" rel="noopener noreferrer">Nature, A paired superficial adenohypophysis is ancestral for jawed vertebrates, 16.12.2026<span aria-hidden="true"> ↗</span></a>
+      </article>
+    </div>
+  </section>
+    <nav class="issue-nav" aria-label="Навигация по выпускам">
+    <div><a href="2026-12-22.html">← Выпуск № 010</a></div>
+    <a class="issue-nav-archive" href="archive.html">Все выпуски</a>
+    <div class="issue-nav-right"><span></span></div>
+  </nav>
+    </main>
+    <footer class="colophon">
+    <div class="colophon-mark">MX Daily</div>
+    <div class="colophon-text">
+      <p>Ежедневная личная газета. Выходит в 08:15 по Москве. Архив и постоянные ссылки — в <a href="archive.html">архиве</a>.</p>
+      <p>Работа и жизнь примерно поровну. Без крипты, политики, спорта, биржевой рутины и обзоров железа. Информационная безопасность — в связке с ИИ. Факты отделены от выводов, ссылки ведут к оригиналам.</p>
+    </div>
+    <div class="colophon-end">© 2026 MX Daily</div>
+  </footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+</body>
+</html>
