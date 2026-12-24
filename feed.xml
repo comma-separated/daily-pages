@@ -5,6 +5,13 @@
   <description>Личная газета об искусственном интеллекте, науке, математике и других интересных вещах</description>
   <language>ru</language>
   <item>
+      <title>NVIDIA выпустила Dory2.0 4B — модель с открытыми весами и переключаемой глубиной — выпуск № 012</title>
+      <link>https://daily.mxmv.ru/2026-12-24.html</link>
+      <guid>https://daily.mxmv.ru/2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 05:15:00 GMT</pubDate>
+      <description>Модель на 4 млрд параметров прогоняет общий блок из 24 слоев от одного до четырех раз на токен: глубину выбирают на запрос, не меняя весов. Все замеры — данные NVIDIA.</description>
+    </item>
+<item>
       <title>Anthropic отчиталась о первых итогах OSS Scanner: 594 проекта и 85 тыс. отчетов — выпуск № 011</title>
       <link>https://daily.mxmv.ru/2026-12-23.html</link>
       <guid>https://daily.mxmv.ru/2026-12-23.html</guid>
