@@ -1,8 +1,8 @@
-const CACHE_NAME = "mx-daily-79d4c1eeb1";
+const CACHE_NAME = "mx-daily-4e71ac2f49";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./2026-12-24.html",
+  "./2026-12-25.html",
   "./archive.html",
   "./manifest.webmanifest",
   "./assets/styles.css?v=d1a837120b",
@@ -12,8 +12,8 @@ const PRECACHE_URLS = [
   "./assets/icon-192.png",
   "./assets/icon-512.png",
   "./assets/icon-maskable-512.png",
-  "./assets/img/gpu-die.jpg",
-  "./assets/img/tropical-clouds-philippine-sea.jpg"
+  "./assets/img/jensen-huang-2024.jpg",
+  "./assets/img/ford-circles.png"
 ];
 const ROOT_URL = new URL("./", self.location.href).href;
 const ASSETS_PREFIX = new URL("./assets/", self.location.href).pathname;
