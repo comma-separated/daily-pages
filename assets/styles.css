@@ -503,14 +503,21 @@ figcaption {
 }
 
 .notes-grid {
+  --notes-gap: 48px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0 48px;
+  gap: 0 var(--notes-gap);
 }
 
 .note {
   padding: 26px 0 30px;
   border-top: 1px solid var(--rule);
+}
+
+.note:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - var(--notes-gap) / 2);
 }
 
 .note .kicker-row {
@@ -890,7 +897,7 @@ figcaption {
   }
 
   .notes-grid {
-    gap: 0 32px;
+    --notes-gap: 32px;
   }
 }
 
@@ -1041,6 +1048,12 @@ figcaption {
 
   .note {
     padding: 22px 0 26px;
+  }
+
+  .note:last-child:nth-child(odd) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
   }
 
   .issue-nav {
