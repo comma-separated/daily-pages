@@ -1,8 +1,8 @@
-const CACHE_NAME = "mx-daily-bb80e6c49e";
+const CACHE_NAME = "mx-daily-6d12b5c6ef";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./2026-12-28.html",
+  "./2026-12-29.html",
   "./archive.html",
   "./manifest.webmanifest",
   "./assets/styles.css?v=b71d960824",
@@ -12,9 +12,9 @@ const PRECACHE_URLS = [
   "./assets/icon-192.png",
   "./assets/icon-512.png",
   "./assets/icon-maskable-512.png",
-  "./assets/img/mx20261228-wafer.jpg",
-  "./assets/img/mx20261228-laptop.jpg",
-  "./assets/img/mx20261228-gut-microflora.jpg"
+  "./assets/img/2026-12-29-science-review.jpg",
+  "./assets/img/2026-12-29-testing-open-closed.png",
+  "./assets/img/2026-12-29-cryptography-blackboard.jpg"
 ];
 const ROOT_URL = new URL("./", self.location.href).href;
 const ASSETS_PREFIX = new URL("./assets/", self.location.href).pathname;
