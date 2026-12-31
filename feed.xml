@@ -5,6 +5,13 @@
   <description>Личная газета об искусственном интеллекте, науке, математике и других интересных вещах</description>
   <language>ru</language>
   <item>
+      <title>RSIBench: может ли агент улучшить себя, переписав собственную обвязку — выпуск № 019</title>
+      <link>https://daily.mxmv.ru/2026-12-31.html</link>
+      <guid>https://daily.mxmv.ru/2026-12-31.html</guid>
+      <pubDate>Thu, 31 Dec 2026 05:15:00 GMT</pubDate>
+      <description>Проверка рекурсивного самосовершенствования без переобучения весов требует метрики, которая отличает перенос от запоминания.</description>
+    </item>
+<item>
       <title>В Claude Desktop нашли скрытый модуль с 153 проверками устройства, управляемый удаленным переключателем — выпуск № 018</title>
       <link>https://daily.mxmv.ru/2026-12-30.html</link>
       <guid>https://daily.mxmv.ru/2026-12-30.html</guid>
