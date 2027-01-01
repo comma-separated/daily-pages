@@ -5,6 +5,13 @@
   <description>Личная газета об искусственном интеллекте, науке, математике и других интересных вещах</description>
   <language>ru</language>
   <item>
+      <title>С 20 мая 2027 года UTC станет непрерывной шкалой: эпоха вставных секунд завершается — выпуск № 020</title>
+      <link>https://daily.mxmv.ru/2027-01-01.html</link>
+      <guid>https://daily.mxmv.ru/2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 05:15:00 GMT</pubDate>
+      <description>Расхождение между атомным временем и вращением Земли больше не компенсируют отдельными секундами — это меняет требования к синхронизации сетей и спутниковых систем.</description>
+    </item>
+<item>
       <title>RSIBench: может ли агент улучшить себя, переписав собственную обвязку — выпуск № 019</title>
       <link>https://daily.mxmv.ru/2026-12-31.html</link>
       <guid>https://daily.mxmv.ru/2026-12-31.html</guid>
